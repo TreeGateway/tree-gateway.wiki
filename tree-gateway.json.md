@@ -1,8 +1,8 @@
-``Thins is the Server config descriptor, and support the following properties:.
+Thins is the Server config descriptor, and support the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
-| database | RedisConfig | Configurations for gateway database (REDIS). | true |
+| database | [RedisConfig](./RedisConfig) | Configurations for gateway database (REDIS). | true |
 | gateway | [GatewayConfig](./gatewayconfig) | The default gateway configuration. | false |
 | middlewarePath | string | Folder where the gateway will install its middleware functions. | false |
 | rootPath | string | The root folder where the gateway will use as its work dir. | false |
