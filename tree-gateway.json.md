@@ -3,7 +3,7 @@ Thins is the Server config descriptor, and support the following properties:.
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
 | database | RedisConfig | Configurations for gateway database (REDIS). | true |
-| gateway | GatewayConfig | The default gateway configuration. | false |
+| gateway | [GatewayConfig](../gatewayconfig) | The default gateway configuration. | false |
 | middlewarePath | string | Folder where the gateway will install its middleware functions. | false |
 | rootPath | string | The root folder where the gateway will use as its work dir. | false |
 
