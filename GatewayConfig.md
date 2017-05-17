@@ -4,24 +4,13 @@ It support the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
-| protocol | [ProtocolConfig](#protocolconfig) | The gateway protocol configuration.  | true |
+| protocol | [ProtocolConfig](../ProtocolConfig) | The gateway protocol configuration.  | true |
 | underProxy | boolean | If we are behind a reverse proxy (Heroku, Bluemix, AWS if you use an ELB, custom Nginx setup, etc). | false |
 | logger | LoggerConfig | Configurations for gateway logger. | false |
 | accessLogger | AccessLoggerConfig | Configurations for gateway access logger. | false |
 | statsConfig | StatsConfig | Configurations for gateway access logger. | false |
 | monitor | Array<MonitorConfig> | Create monitors to actively collect some stats. | false |
 | admin | AdminConfig | If provided, Configure the admin service for the gateway. | false |
-
-
-## ProtocolConfig
-
-Configure a protocol to be used by Tree-Gateway or by the Gateway Admin API.
-
-It support the following properties:
-
-| Property | Type | Description | Required |
-| -------- | ---- | ----------- | -------- |
-| http | HttpConfig | The gateway protocol configuration.  | true |
 
 
 
