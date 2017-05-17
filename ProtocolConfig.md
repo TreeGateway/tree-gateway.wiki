@@ -1,4 +1,4 @@
-Configure a protocol to be used by Tree-Gateway or by the Gateway Admin API.
+Configure a protocol to be used by [Tree-Gateway](./gatewayconfig) or by the [Gateway Admin API](./AdminConfig).
 
 It support the following properties:
 
