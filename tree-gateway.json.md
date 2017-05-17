@@ -8,7 +8,7 @@ Thins is the Server config descriptor, and support the following properties:.
 | rootPath | string | The root folder where the gateway will use as its work dir. | false |
 
 Example:
-```typescript
+```json
 {
     "rootPath": ".",
     "database": {
