@@ -1,4 +1,4 @@
-## [Gateway Configuration](./Gateway-Configuration):
+#### [Gateway Configuration](./Gateway-Configuration):
   - [tree-gateway.json](tree-gateway.json)
     - [RedisConfig](RedisConfig)
     - [GatewayConfig](gatewayconfig)
