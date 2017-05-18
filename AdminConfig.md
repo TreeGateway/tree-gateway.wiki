@@ -9,7 +9,7 @@ It support the following properties:
 | accessLogger | [AccessLoggerConfig](./AccessLoggerConfig) | Configurations for admin access log.  | false |
 | disableStats | boolean | If true, disabled the statistical data recording for admin tasks. | false |
 | apiDocs | [ApiDocs](#apidocs) | If provided, the service will publish all api documentation under the informed path. | false |
-| cors | [CorsConfig(./CorsConfig)] | Configure cors support for Admin API requests. | false |
+| cors | [CorsConfig](./CorsConfig) | Configure cors support for Admin API requests. | false |
 
 ## UsersConfig
 
