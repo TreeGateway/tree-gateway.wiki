@@ -4,7 +4,7 @@ It support the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
-| level | 'error' or 'info' or 'debug' | Configure the minimum log level. | false |
+| level | ```'error'```, ```'info'``` or ```'debug'``` | Configure the minimum log level. | false |
 | console | [LogConsoleConfig](#logconsoleconfig) | Configure a Console reporter for the log system. | false |
 | file | [LogFileConfig](#logfileconfig) | Configure a File reporter for the log system. | false |
 
