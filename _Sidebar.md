@@ -6,3 +6,4 @@
       - [MonitorConfig](MonitorConfig)
       - [LoggerConfig](LoggerConfig)
       - [AccessLoggerConfig](AccessLoggerConfig)
+      - [StatsConfig](StatsConfig)
