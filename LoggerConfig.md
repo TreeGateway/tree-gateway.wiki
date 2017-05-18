@@ -15,6 +15,7 @@ It support the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
+| level | ```'error'```, ```'info'``` or ```'debug'``` | Configure the minimum log level for this reporter. | false |
 | timestamp | boolean | Flag indicating if we should prepend output with timestamps (default true). | false |
 | silent | boolean | Flag indicating whether to suppress output. | false |
 | colorize | boolean |  Flag indicating if we should colorize output. | false |
@@ -33,6 +34,7 @@ It support the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
+| level | ```'error'```, ```'info'``` or ```'debug'``` | Configure the minimum log level for this reporter. | false |
 | outputDir | string | The directory name where the log files will be saved. | false |
 | timestamp | boolean | Flag indicating if we should prepend output with timestamps (default true). | false |
 | silent | boolean | Flag indicating whether to suppress output. | false |
@@ -58,6 +60,7 @@ Example:
     "logger": {
         "level": "info",
         "console": {
+            "level": "error",
             "colorize": true
         },
         "file": {
