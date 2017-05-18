@@ -13,4 +13,4 @@
   - [userAdmin](userAdmin)
   - [Admins REST API](RestAPI)
   - [Node SDK](./SDK)
-  - [CLI](./cli) admin
+  - [CLI](./cli)
