@@ -9,11 +9,8 @@ It support the following properties:
 | logger | LoggerConfig | Configurations for gateway logger. | false |
 | accessLogger | AccessLoggerConfig | Configurations for gateway access logger. | false |
 | statsConfig | StatsConfig | Configurations for gateway access logger. | false |
-| monitor | [MonitorConfig](#monitorconfig)[] | Create monitors to actively collect some stats. | false |
+| monitor | [MonitorConfig](./MonitorConfig)[] | Create monitors to actively collect some stats. | false |
 | admin | AdminConfig | If provided, Configure the admin service for the gateway. | false |
-
-
-
 
 Example:
 ```json
