@@ -19,7 +19,7 @@ The program allow you to
   - List existing users;
   - (Re)define the password for a given user.
 
-You must also, inform the location of the tree-gateway.json config file.
+You must also, inform the location of the [tree-gateway.json](./tree-gateway.json) config file.
 
 Example. To create a new user:
 ```sh
