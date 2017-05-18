@@ -10,3 +10,7 @@
       - [StatsConfig](StatsConfig)
       - [AdminConfig](AdminConfig)
       - [CorsConfig](CorsConfig)
+  - [userAdmin](userAdmin)
+  - [Admins REST API](RestAPI)
+  - [Node SDK](./SDK)
+  - [CLI](./cli) admin
