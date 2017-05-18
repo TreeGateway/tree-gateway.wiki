@@ -1,4 +1,4 @@
-Describes the configuration for the AccessLog system.
+Describes the configuration for the AccessLog system. This log system, logs only the accesses (each request to the gateway server)
 
 It support the following properties:
 
