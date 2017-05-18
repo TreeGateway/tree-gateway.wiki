@@ -8,3 +8,4 @@
       - [LoggerConfig](LoggerConfig)
       - [AccessLoggerConfig](AccessLoggerConfig)
       - [StatsConfig](StatsConfig)
+      - [AdminConfig](AdminConfig)
