@@ -13,16 +13,65 @@ It support the following properties:
 
 ## UsersConfig
 
+Configure the service used to manage the users that can access the admin tasks.
+
+It support the following properties:
+
+| Property | Type | Description | Required |
+| -------- | ---- | ----------- | -------- |
+| jwtSecret | string | The secret or a path to a secret key used to generate JWT tokens for users authentication. | true |
 
 ## ApiDocs
 
-export interface ApiDocs {
-    /**
-     * The path where deploy the docs.
-     */
-    path: string;
-    /**
-     * The hostname where swagger will point the operations
-     */
-    host?: string;
+If provided, configure how to publish the api documentation.
+
+It support the following properties:
+
+| Property | Type | Description | Required |
+| -------- | ---- | ----------- | -------- |
+| path | string | The path where deploy the docs. | true |
+| host | string | The hostname where swagger will point the operations. | false |
+
+If the host is not provided, the swagger file will point all operations the hostname of the machine running the service.
+
+Example:
+```json
+{
+    "admin": {
+        "protocol": {
+            "https": {
+                "listenPort": 8001,
+                "privateKey": "./server.key",
+                "certificate": "./server.crt"                        
+            }
+        },
+        "accessLogger": {
+            "msg": "HTTP {{req.method}} - {{res.statusCode}} - {{req.url}} ({{res.responseTime}}ms) ",
+            "console": {
+                "timestamp": true,
+                "colorize": true
+            },
+            "file": {
+                "timestamp": true,
+                "json": false,
+                "prettyPrint": true,
+                "outputDir": "./logs"
+            }
+        },
+        "userService": {
+            "jwtSecret": "secret"
+        },
+        "apiDocs": {
+            "path": "api-docs",
+            "host": "localhost"
+        },
+        "cors" : {
+            "origin": {
+                "allow": [{
+                    "value": "*"
+                }]
+            }
+        }
+    }
 }
+```
