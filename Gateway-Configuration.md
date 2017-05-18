@@ -1,0 +1,1 @@
+Tree Gateway uses a Redis database to store its configurations and to manage all nodes of a tree-gateway cluster.
