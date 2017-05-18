@@ -16,6 +16,14 @@ $ docker run -p 6379:6379 -d --name redis redis:3.0.7-alpine
 ```sh
 $ npm install tree-gateway -g
 ```
+And now, you can run the gateway through the command:
+
+```sh
+$ treeGateway -c ./tree-gateway.json
+```
+Where, the ```./tree-gateway.json``` file is the server config file that you must configure, according to [tree-gateway.json](./tree-gateway.json) syntax.
+
+
 Or, for docker users:
 
 ```sh
