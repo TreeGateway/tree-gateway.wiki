@@ -11,7 +11,7 @@
       - [AdminConfig](AdminConfig)
       - [CorsConfig](CorsConfig)
   - [userAdmin](userAdmin)
-  - [Admins REST API](RestAPI)
+  - [Admin REST API](RestAPI)
   - [Node SDK](./SDK)
   - [CLI](./cli)
 
