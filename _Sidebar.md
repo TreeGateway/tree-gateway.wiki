@@ -9,3 +9,4 @@
       - [AccessLoggerConfig](AccessLoggerConfig)
       - [StatsConfig](StatsConfig)
       - [AdminConfig](AdminConfig)
+      - [CorsConfig](CorsConfig)
