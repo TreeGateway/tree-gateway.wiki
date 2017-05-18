@@ -1,12 +1,12 @@
 Thins describes a Monitor configuration. It can be configured inside [GatewayConfig](./gatewayconfig).
 
-A Monitor is an scheduled agent that can collect some kind of stats data periodically. Tree Gateway delivery two embeded Monitors: ```CpuMonitor``` and ```MemMonitor```, but is possible to define your own Monitor, installing a middleware.
+A Monitor is an scheduled agent that can collect some kind of stats data periodically. Tree Gateway delivery two embeded Monitors: ```CpuMonitor``` and ```MemMonitor```.
 
 MonitorConfig support the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
-| name | string | name of the monitor. Can be ```cpu```, ```mem``` or a name of a custom middleware installed | true |
+| name | string | name of the monitor. Can be ```cpu``` or ```mem``` | true |
 | statsConfig | [StatsConfig](./StatsConfig) | Configuration for stats collection | true |
 
 Example:
