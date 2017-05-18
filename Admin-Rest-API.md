@@ -1,4 +1,4 @@
-It is important that you enable the ["admin"](./AdminConfig) service in the ["gateway"](./gatewayconfig) on your [tree-gateway.json](./tree-gateway.json) file. If you do not enable it, no configuration can be done through this gateway instance.
+It is important that you enable the ["admin"](./AdminConfig) service in the ["gateway"](./gatewayconfig) property of your [tree-gateway.json](./tree-gateway.json) file. If you do not enable it, no configuration can be done through this gateway instance.
 
 Note that you can have this configuration enabled just for some machines (maybe located in a separated network).
 
