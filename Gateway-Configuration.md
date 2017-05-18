@@ -14,3 +14,7 @@ So, all of those configurations are made directly into the redis database. Messa
   - Use the [CLI](./cli) admin.
 
 All of those tools will help you to send the configurations to the redis database.
+
+But, before you can change any gateway configuration, you need to define one first user and password to you. With this first user created, you can use any the above methods (REST API, SDK or CLI) to manage all of your configurations, including the creation of other users to the gateway admin service.
+
+To create this fisrt user, you must use the [userAdmin](./userAdmin) tool. 
