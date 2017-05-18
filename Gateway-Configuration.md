@@ -1,31 +1,16 @@
+When tree-gateway is started, it uses the file [tree-gateway.json](./tree-gateway.json) to load the initial configurations it needs to start. The most important one is the location of Redis database.
 
-## Requirements
+Then, knowing where the redis database is, the gateway can ask database for all other configurations, including the installed middlewares and APIs.
 
-Tree Gateway uses a Redis database to store its configurations and to manage all nodes of a tree-gateway cluster.
+The redis database store configurations about:
+  - **the gateway itself** - which kind os services are enabled / monitors / protocols and ports for the listening services / loggers etc;
+  - **the admin users** - Who can access the configuration services;
+  - **the installed middlewares** - To extend gateway features / listen an handle events etc;
+  - **and all API configurations** - The main purpose of the gateway: to route, secure and manage your APIs.
 
-So, if don't have a [redis](https://redis.io/) database already running, install a new one before continue.
+So, all of those configurations are made directly into the redis database. Messages are sent to all cluster nodes when some of them is changed. We provide 3 different ways to you manage all of those configurations: 
+  - Use the [Admins REST API](./RestAPI);
+  - Use the [Node JS SDK](./SDK);
+  - Use the [CLI](./cli) admin.
 
-For [docker](https://www.docker.com/) users, the easiest way to have a simple standalone redis running is just execute:
-
-```sh
-$ docker run -p 6379:6379 -d --name redis redis:3.0.7-alpine
-```
-
-## Installation
-
-```sh
-$ npm install tree-gateway -g
-```
-And now, you can run the gateway through the command:
-
-```sh
-$ treeGateway -c ./tree-gateway.json
-```
-Where, the ```./tree-gateway.json``` file is the server config file that you must configure, according to [tree-gateway.json](./tree-gateway.json) syntax.
-
-
-Or, for docker users:
-
-```sh
-$ docker run --name tree-gateway -p 8000:8000 --link redis:redis -d tree-gateway
-```
+All of those tools will help you to send the configurations to the redis database.
