@@ -1,4 +1,4 @@
-Thins is the Gateway config descriptor. It can be configured inside [tree-gateway.json](./tree-gateway.json) file or passed directly to ```SDK.gateway.updateConfig()``` method.
+This is the Gateway config descriptor. It can be configured inside [tree-gateway.json](./tree-gateway.json) file or passed directly to ```SDK.gateway.updateConfig()``` method.
 
 It support the following properties:
 
