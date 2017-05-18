@@ -1,4 +1,4 @@
-Thins describes a Monitor configuration. It can be configured inside [GatewayConfig](./gatewayconfig).
+This describes a Monitor configuration. It can be configured inside [GatewayConfig](./gatewayconfig).
 
 A Monitor is an scheduled agent that can collect some kind of stats data periodically. Tree Gateway delivery two embeded Monitors: ```CpuMonitor``` and ```MemMonitor```.
 
