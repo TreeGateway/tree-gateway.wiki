@@ -5,3 +5,4 @@
       - [ProtocolConfig](ProtocolConfig)
       - [MonitorConfig](MonitorConfig)
       - [LoggerConfig](LoggerConfig)
+      - [AccessLoggerConfig](AccessLoggerConfig)
