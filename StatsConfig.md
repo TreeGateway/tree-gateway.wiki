@@ -1,0 +1,34 @@
+Describes the default configuration for the Stats collector. Each API can override this behavior for any kind of stats collector. 
+
+It support the following properties:
+
+| Property | Type | Description | Required |
+| -------- | ---- | ----------- | -------- |
+| granularity | [GranularityConfig](#granularityconfig) | The time serie granularity configuration. | true |
+| prefix | string | A prefix for the timeseries keys on database. | false |
+
+
+## GranularityConfig
+Configure the granularity of the stats collections
+
+It support the following properties:
+
+| Property | Type | Description | Required |
+| -------- | ---- | ----------- | -------- |
+| duration | string | The amout of time used to agregate the time series. | true |
+| ttl | string | Time to live for each time serie. | true |
+
+Both properties here are expressed using [human-interval](https://www.npmjs.com/package/human-interval).
+
+Example:
+
+```json
+{
+    "statsConfig": {
+        "granularity": {
+            "duration": "1 hour",
+            "ttl": "2 days"
+        }
+    }
+}
+```
