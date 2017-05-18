@@ -6,11 +6,11 @@ It support the following properties:
 | -------- | ---- | ----------- | -------- |
 | protocol | [ProtocolConfig](./ProtocolConfig) | The gateway protocol configuration.  | true |
 | underProxy | boolean | If we are behind a reverse proxy (Heroku, Bluemix, AWS if you use an ELB, custom Nginx setup, etc). | false |
-| logger | LoggerConfig | Configurations for gateway logger. | false |
-| accessLogger | AccessLoggerConfig | Configurations for gateway access logger. | false |
-| statsConfig | StatsConfig | Configurations for gateway access logger. | false |
+| logger | [LoggerConfig](./LoggerConfig) | Configurations for gateway logger. | false |
+| accessLogger | [AccessLoggerConfig](./AccessLoggerConfig) | Configurations for gateway access logger. | false |
+| statsConfig | [StatsConfig](./StatsConfig) | Configurations for gateway access logger. | false |
 | monitor | [MonitorConfig](./MonitorConfig)[] | Create monitors to actively collect some stats. | false |
-| admin | AdminConfig | If provided, Configure the admin service for the gateway. | false |
+| admin | [AdminConfig](./AdminConfig) | If provided, Configure the admin service for the gateway. | false |
 
 Example:
 ```json
