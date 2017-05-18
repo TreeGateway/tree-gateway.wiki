@@ -3,3 +3,4 @@ Configurations:
     - [RedisConfig](RedisConfig)
     - [GatewayConfig](gatewayconfig)
       - [ProtocolConfig](ProtocolConfig)
+      - [MonitorConfig](MonitorConfig)
