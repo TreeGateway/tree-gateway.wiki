@@ -4,3 +4,4 @@
     - [GatewayConfig](gatewayconfig)
       - [ProtocolConfig](ProtocolConfig)
       - [MonitorConfig](MonitorConfig)
+      - [LoggerConfig](LoggerConfig)
