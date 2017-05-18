@@ -45,14 +45,14 @@ or
         "origin": {
             "allow": { "value": "http://example1.com"}
         },
-        methods: ["GET", "PUT", "POST"],
-        allowedHeaders: ["Content-Type", "Authorization"]
+        "methods": ["GET", "PUT", "POST"],
+        "allowedHeaders": ["Content-Type", "Authorization"]
     },
     {
         "origin": {
             "allow": { "value": "http://example2.com"}
         },
-        methods: ["PUT", "POST"]
+        "methods": ["PUT", "POST"]
     }]
 }
 ```
@@ -75,7 +75,7 @@ Example:
 {
     "cors" : [{
         "origin": {
-            "allow": { "regexp": "/example\.com$/"}
+            "allow": { "regexp": "/example\\.com$/"}
         }
     }]
 }
