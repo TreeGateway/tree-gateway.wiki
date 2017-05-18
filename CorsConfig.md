@@ -1,4 +1,4 @@
-Configurations for [cors](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS).
+Configurations for [cors](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS) requests.
 
 It support the following properties:
 
