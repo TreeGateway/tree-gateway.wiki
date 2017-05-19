@@ -5,59 +5,20 @@ To create a new API, you can:
 
 No matters which method you are using to configure the API. You will need provide an API configuration object that has the following properties:
 
+| Property | Type | Description | Required |
+| -------- | ---- | ----------- | -------- |
+| id | string | The API identifier. If not provided during API creating, an uuid is used. | false |
+| name | string | The API name. | true |
+| version | string | The API version. More than one version can be published for the same API name. | true |
+| path | string | The path where the gateway will listen for requests that should be proxied for the current API. | true |
+| description | string | An optional description for API. | false |
+| group | [Group](#group)[] | Configure groups of endpoints. | false |
+| proxy | [Proxy](./Proxy) | Configuration for the API proxy engine. | true |
+| throttling | [ThrottlingConfig](./ThrottlingConfig)[] | Configuration for the API proxy engine. | false |
+| authentication | [AuthenticationConfig](./AuthenticationConfig) | Configuration for API authentication. | false |
+| cache | [CacheConfig](./CacheConfig)[] | Configuration for API cache. | false |
+| circuitBreaker | [CircuitBreakerConfig](./CircuitBreakerConfig)[] | Configuration for api [circuit breaker](http://doc.akka.io/docs/akka/snapshot/common/circuitbreaker.html). | false |
+| cors | [ApiCorsConfig](./ApiCorsConfig)[] | Configure [cors](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS) support for API requests. | false |
 
+## Group
 
-   /**
-     * The API ID.
-     */
-    id?: string;
-    /**
-     * The API name. Used to identify the API on admin console.
-     */
-    name: string;
-    /**
-     * The API version. More than one version can be published for the same API.
-     */
-    version: string;
-    /**
-     * An optional description for API.
-     */
-    description?: string;
-    /**
-     * The path where the gateway will listen for requests that should be proxied
-     * for the current API.
-     */
-    path: string;
-    /**
-     * Configuration for the API proxy engine.
-     */
-    proxy: Proxy;
-    /**
-     * Configure groups of endpoints
-     */
-    group?: Array<Group>;
-    /**
-     * Configuration for the rate limit engine.
-     */
-    throttling?: Array<ThrottlingConfig>;
-    /**
-     * Configuration for API authentication.
-     */
-    authentication?: AuthenticationConfig;
-    /**
-     * Configuration for API cache.
-     */
-    cache?: Array<CacheConfig>;
-    /**
-     * Configuration for api circuit breaker, following the pattern
-     * [Circuit Breaker](http://doc.akka.io/docs/akka/snapshot/common/circuitbreaker.html).
-     */
-    circuitBreaker?: Array<CircuitBreakerConfig>;
-    /**
-     * Configure cors support for API requests. It uses the [cors](https://www.npmjs.com/package/cors) module.
-     */
-    cors?: Array<ApiCorsConfig>;
-    /**
-     * Configuration for service discovery.
-     */
-    serviceDiscovery?: ServiceDiscoveryConfig;
