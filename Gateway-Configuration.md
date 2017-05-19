@@ -10,7 +10,7 @@ The redis database store configurations about:
 
 So, all of those configurations are made directly into the redis database. Messages are sent to all cluster nodes when some of them is changed. We provide 3 different ways to you manage all of those configurations: 
   - Use the [Admins REST API](./Admin-Rest-API);
-  - Use the [Node JS SDK](./SDK);
+  - Use the [Node JS SDK](./Node-SDK);
   - Use the [CLI](./cli) admin.
 
 All of those tools will help you to send the configurations to the redis database.
