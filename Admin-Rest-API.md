@@ -25,6 +25,8 @@ The following configuration enables the admin service to listen, via ```https```
 
 Accessing this URL ```https://localhost:8001/api-docs```, you can see the swagger-ui interface, that allows you to explore and interact with the API.
 
+[[images/rest-api.png]]
+
 You can also access the API swagger file through: 
 ```
 http://localhost:8001/api-docs/json
@@ -32,10 +34,23 @@ or
 http://localhost:8001/api-docs/yaml
 ```
 
-Note that you need to provide an access token to all methods on the Admin API. To obtain this token, you must authenticate with the user you created in the previous step, by calling the endpoint:
+You need to provide an access token to all methods on the Admin API. To obtain this token, you must authenticate with the user you created in the previous step, by calling the endpoint:
 
 ```
 http://localhost:8001/users/authentication
 ```
+To do this through this swagger-ui, just follow the next steps.
 
-Note that you can authenticate through the swagger-ui interface.
+Call /users/authenticate endpoint.
+
+[[images/rest-api.png]]
+
+Use the user you created with [userAdmin](./userAdmin) tool. The service will return a JWT token. Copy it.
+
+Now you can authenticate through the swagger-ui interface, clicking in the red bang icon that appears on every api entrypoint to indicate you need authetication. Once you click it, a dialog will be opened to you enter your credentials. Just enter ```JWT <your token>``` and authenticate.
+
+[[images/auth.png]]
+
+And the red bang comes blue. You are authenticated and can call any API method.
+
+[[images/authenticated.png]]
