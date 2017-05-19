@@ -1,4 +1,5 @@
 treeGatewayConfig command line tool uses the [Node.js SDK](./Node-SDK) to allow gateway management through command line scripts.
+
 Ensure that you have already installed the gateway:
 
 ```sh
