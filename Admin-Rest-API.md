@@ -43,7 +43,7 @@ To do this through this swagger-ui, just follow the next steps.
 
 Call /users/authenticate endpoint.
 
-[[images/rest-api.png]]
+[[images/token.png]]
 
 Use the user you created with [userAdmin](./userAdmin) tool. The service will return a JWT token. Copy it.
 
