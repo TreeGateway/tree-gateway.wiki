@@ -9,7 +9,7 @@ The redis database store configurations about:
   - **and all API configurations** - The main purpose of the gateway: to route, secure and manage your APIs.
 
 So, all of those configurations are made directly into the redis database. Messages are sent to all cluster nodes when some of them is changed. We provide 3 different ways to you manage all of those configurations: 
-  - Use the [Admins REST API](./RestAPI);
+  - Use the [Admins REST API](./Admin-Rest-API);
   - Use the [Node JS SDK](./SDK);
   - Use the [CLI](./cli) admin.
 
