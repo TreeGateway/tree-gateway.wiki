@@ -1,0 +1,1 @@
+Configure how requests must be proxied to the target API
