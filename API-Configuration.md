@@ -7,7 +7,7 @@ No matters which method you are using to configure the API. You will need provid
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
-| id | string | The API identifier. If not provided during API creating, an uuid is used. | false |
+| id | string | The API identifier. If not provided during API creation, an uuid is used. | false |
 | name | string | The API name. | true |
 | version | string | The API version. More than one version can be published for the same API name. | true |
 | path | string | The path where the gateway will listen for requests that should be proxied for the current API. | true |
