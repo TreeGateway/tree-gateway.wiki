@@ -16,3 +16,4 @@
   - [CLI](./cli)
 
 #### [APIs Management](./APIs-Management):
+  - [API Configuration](API-Configuration)
