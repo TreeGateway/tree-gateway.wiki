@@ -18,3 +18,15 @@
 #### [APIs Management](./APIs-Management):
   - [API Configuration](API-Configuration)
   - [Routing](Proxy)
+
+#### [Middlewares](./Middlewares):
+  - [cors/origin](./Cors-Origin)
+  - [Request Filter](./Request-Filter)
+  - [Request Interceptor](./Request-Interceptor)
+  - [Response Interceptor](./Response-Interceptor)
+  - [Auth Strategy](./Auth-Strategy)
+  - [Auth Verify](./Auth-Verify)
+  - [Throttling Key](./Throttling-Key)
+  - [Throttling Handler](./Throttling-Handler)
+  - [Throttling Skip](./Throttling-Skip)
+  - [Circuit Breaker Handler](./Circuit-Breaker-Handler)
