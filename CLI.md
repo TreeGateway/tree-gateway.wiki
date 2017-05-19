@@ -27,3 +27,18 @@ Ex: Configuring gateway object via cli:
 ```sh
 $ treeGatewayConfig gateway -u <userName> -p <password> -s http://localhost:8001/api-docs/json --update ./myGateway.config.json
 ```
+
+If you need help for a specific command, just type:
+
+```sh
+$ treeGatewayConfig <command> -h
+```
+
+Example:
+```sh
+$ treeGatewayConfig apis -h
+```
+
+Will show the list with descriptions of all operations supported by ```apis``` command.
+
+
