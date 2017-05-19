@@ -12,7 +12,7 @@
       - [CorsConfig](CorsConfig)
   - [userAdmin](userAdmin)
   - [Admin REST API](Admin-Rest-API)
-  - [Node SDK](./SDK)
+  - [Node SDK](./Node-SDK)
   - [CLI](./cli)
 
 #### [APIs Management](./APIs-Management):
