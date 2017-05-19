@@ -51,6 +51,6 @@ Now you can authenticate through the swagger-ui interface, clicking in the red b
 
 [[images/auth.png]]
 
-And the red bang comes blue. You are authenticated and can call any API method.
+And the red bang becomes blue. You are authenticated and can call any API method.
 
 [[images/authenticated.png]]
