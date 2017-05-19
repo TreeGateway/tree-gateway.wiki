@@ -17,68 +17,133 @@ The Proxy configuration object supports the following properties:
 | memoizeHost | boolean | Defaults to true. When true, the host argument will be parsed on first request, and memoized for all subsequent requests. When false, host argument will be parsed on each request. | false |
 | disableParseReqBody | boolean | Allows you to control parsing the request body. Disabling body parsing is useful for large uploads where it would be inefficient to hold the data in memory. | false |
 
+## Filter
 
-/**
- * Add filters to the request pipeline. A Filter is a function that receives
- * the request and the response object and must return a boolean value to inform
- * it the given request should target the destination API or if it should be ignored.
- */
-export interface Filter {
-    /**
-     * The filter name.
-     */
-    name: string;
-    /**
-     * A list of groups that should be filtered by this filter. If not provided, everything
-     * will be filtered.
-     * Defaults to *.
-     */
-    group?: Array<string>;
-}
+Configure  [request filters](./Request-Filter) to the request pipeline. If you configure more than one filter, they are all applied following the same order as defined here into this list.
 
-/**
- * Add interceptors to the request pipeline. An Interceptor is a function that receives
- * the request or the response object and can modify these objects.
- */
-export interface Interceptors {
-    /**
-     * A list of request interceptors
-     */
-    request: Array<Interceptor>;
-    /**
-     * A list of response interceptors
-     */
-    response: Array<Interceptor>;
-}
+Each Filter Configuration has the following properties:
 
-/**
- * An Interceptor is a function that receives
- * the request or the response object and can modify these objects.
- */
-export interface Interceptor {
-    /**
-     * The interceptor name.
-     */
-    name: string;
-    /**
-     * A list of groups that should be filtered by this filter. If not provided, everything
-     * will be filtered.
-     * Defaults to *.
-     */
-    group?: Array<string>;
-}
+| Property | Type | Description | Required |
+| -------- | ---- | ----------- | -------- |
+| name | string | The Filter name. | true |
+| group | string[] | A list of [group](./API-Configuration#group) names that should be filtered by this filter. If not provided, everything will be filtered. | false |
 
-export interface Target {
-    /**
-     * The proxy target host.
-     */
-    host: string;
-    /**
-     * A list of allowed groups
-     */
-    allow?: Array<string>;
-    /**
-     * A list of denied groups
-     */
-    deny?: Array<string>;
+Example:
+```json
+{
+    "proxy": {
+        "target": {
+            "host": "http://httpbin.org"
+        },
+        "filter": [
+            {
+                "name": "myCustomFilter",
+                "group": ["Group1"]
+            },
+            {
+                "name": "mySecondFilter", 
+                "group": ["Group2"]
+            }
+        ],
+        "timeout": 5000
+    }
 }
+```
+
+## Interceptors
+
+Configure  [request](./Request-Interceptor) and [response](./Response-Interceptor) to the request pipeline. 
+
+It supports the following properties:
+
+| Property | Type | Description | Required |
+| -------- | ---- | ----------- | -------- |
+| request | [Interceptor](#interceptor)[] | A list of request interceptor names | true |
+| response | [Interceptor](#interceptor)[] | A list of response interceptor names | true |
+
+## Interceptor
+
+Configure a request or response interceptor.
+
+It supports the following properties:
+
+| Property | Type | Description | Required |
+| -------- | ---- | ----------- | -------- |
+| name | string | The Interceptor name. | true |
+| group | string[] | A list of [group](./API-Configuration#group) names that should be intercepted by this interceptor. If not provided, everything will be intercepted. | false |
+
+Example:
+```json
+{
+    "proxy": {
+        "target": {
+            "host": "http://httpbin.org"
+        },
+        "interceptor": {
+            "request": [
+                {"name":"myRequestInterceptor", "group": ["Group1"]},
+                {"name":"mySecondRequestInterceptor"}
+            ], 
+            "response": [
+                {"name":"myResponseInterceptor"}, 
+                {"name":"SecondInterceptor", "group": ["Group1"]}
+            ] 
+        },
+        "timeout": 5000
+    }
+}
+```
+
+## Target
+
+Configure the target of the proxied API.
+
+It supports the following properties:
+
+| Property | Type | Description | Required |
+| -------- | ---- | ----------- | -------- |
+| host | string | The proxy target host. | true |
+| allow | string[] | A list of [group](./API-Configuration#group) names that is allowed to access the target API. | false |
+| deny | string[] | A list of [group](./API-Configuration#group) names that is not allowed to access the target API. | false |
+
+You can force the protocol to be used on target host connection, as:
+
+```json
+{
+    "proxy": {
+        "target": {
+            "host": "http://httpbin.org"
+        }
+    }
+}
+```
+
+Or you can leave the decision for the gateway:
+
+```json
+{
+    "proxy": {
+        "target": {
+            "host": "httpbin.org"
+        }
+    }
+}
+```
+
+So the gateway will use the same protocol used to access the gateway for the request to the target.
+
+If you want to force https for the target API request, use the https option.
+
+Example:
+```json
+{
+    "proxy": {
+        "target": {
+            "host": "http://httpbin.org",
+            "allow": ["Group1"],
+            "deny": ["Group2"]
+        },
+        "timeout": 5000
+    }    
+}
+```
