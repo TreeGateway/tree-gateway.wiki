@@ -51,10 +51,10 @@ Call /users/authenticate endpoint.
 
 Use the user you created with [userAdmin](./userAdmin) tool. The service will return a JWT token. Copy it.
 
-Now you can authenticate through the swagger-ui interface, clicking in the red bang icon that appears on every api entrypoint to indicate you need authetication. Once you click it, a dialog will be opened to you enter your credentials. Just enter ```JWT <your token>``` and authenticate.
+Now you can authenticate through the swagger-ui interface, clicking in the red ```i``` icon that appears on every api entrypoint to indicate you need authetication. Once you click it, a dialog will be opened to you enter your credentials. Just enter ```JWT <your token>``` and authenticate.
 
 [[images/auth.png]]
 
-And the red bang becomes blue. You are authenticated and can call any API method.
+And the red icon becomes blue. You are authenticated and can call any API method.
 
 [[images/authenticated.png]]
