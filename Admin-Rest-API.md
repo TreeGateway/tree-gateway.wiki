@@ -36,9 +36,13 @@ http://localhost:8001/api-docs/yaml
 
 You need to provide an access token to all methods on the Admin API. To obtain this token, you must authenticate with the user you created in the previous step, by calling the endpoint:
 
+
 ```
 http://localhost:8001/users/authentication
 ```
+
+Then you must inform this token through the ```Authorization: JWT <token>``` header on every Admin API request.
+
 To do this through this swagger-ui, just follow the next steps.
 
 Call /users/authenticate endpoint.
