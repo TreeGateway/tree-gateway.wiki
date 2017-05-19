@@ -17,3 +17,4 @@
 
 #### [APIs Management](./APIs-Management):
   - [API Configuration](API-Configuration)
+  - [Routing](Proxy)
