@@ -1,7 +1,7 @@
 A Request Interceptor is a function that receives two request objects as parameters. Both of them follow the [express](http://expressjs.com) contract for the request object.
 
-The first parameter represents the request that is being created by the proxy engine targeting the destination API.
-The second parameter represents the request received by the gateway from the client.
+  - The first parameter represents the request that is being created by the proxy engine targeting the destination API.
+  - The second parameter represents the request received by the gateway from the client.
      
 Each interceptor must be defined on its own .js file. 
 
@@ -24,7 +24,7 @@ module.exports = function(proxyReq, originalReq) {
 };
 ```
 
-You can configure a request interceptor middleware: 
+You can configure a request interceptor middleware through: 
 
   - Admin Rest API: ```POST /midleware/interceptors/request```
   - SDK: ```sdk.middleware.addRequestInterceptor(name, fileName);```

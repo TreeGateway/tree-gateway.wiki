@@ -1,4 +1,4 @@
-A Response Interceptor is a function that receives thr following parameters:
+A Response Interceptor is a function that receives the following parameters:
   - originalResponse:  The response received from the destination API.
   - data: the body of the responsed received from the destination API.
   - request: the request received by gateway from the client.
@@ -24,7 +24,7 @@ module.exports = function(originalResponse, data, request, response, callback) {
 };
 ```
 
-You can configure a request interceptor middleware: 
+You can configure a request interceptor middleware through: 
 
   - Admin Rest API: ```POST /midleware/interceptors/response```
   - SDK: ```sdk.middleware.addResponseInterceptor(name, fileName);```

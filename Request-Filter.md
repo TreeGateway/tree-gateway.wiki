@@ -13,7 +13,7 @@ module.exports = function (request, response) {
 };
 ```
 
-You can configure a request filter middleware: 
+You can configure a request filter middleware through: 
 
   - Admin Rest API: ```POST /midleware/filters```
   - SDK: ```sdk.middleware.addFilter(name, fileName);```
