@@ -70,7 +70,67 @@ Note that you can pass anything you need here.
 
 ## BasicAuthentication
 
+Configure authentication to use the [http basic](https://github.com/jaredhanson/passport-http) strategy.
+
+It support the following properties:
+
+| Property | Type | Description | Required |
+| -------- | ---- | ----------- | -------- |
+| verify | string | A [middleware](./Auth-Verify) that check the credentials and call done with the authenticated user object. | true |
+
+
+The verify middleware should receive the following parameters:
+  - userid: The username.
+  - password: The password.
+  - done:  is a passport error first callback accepting arguments done(error, user, info)
+
+Example:
+
+```json
+{
+    "authentication": {
+        "strategy": {
+            "basic": {
+                "verify": "verifyBasicUser"
+            }
+        },
+        "group": ["Group1"]        
+    }
+}
+```
+
 ## LocalAuthentication
+
+Configure authentication to use the [local](https://github.com/jaredhanson/passport-local) strategy.
+
+It support the following properties:
+
+| Property | Type | Description | Required |
+| -------- | ---- | ----------- | -------- |
+| verify | string | A [middleware](./Auth-Verify) that check the credentials and call done with the authenticated user object. | true |
+| usernameField | string | The name of the form field that informs the username. Defaults to 'username' | false |
+| passwordField | string | The name of the form field that informs the password. Defaults to 'password' | false |
+
+The verify middleware should receive the following parameters:
+  - userid: The username.
+  - password: The password.
+  - done:  is a passport error first callback accepting arguments done(error, user, info)
+
+Example:
+
+```json
+{
+    "authentication": {
+        "strategy": {
+            "local": {
+                "usernameField": "userid",
+                "passwordField": "passwd",
+                "verify": "verifyBasicUser"
+            }
+        }
+    }
+}
+```
 
 ## JWTAuthentication
 
