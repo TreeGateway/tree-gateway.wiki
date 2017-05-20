@@ -13,7 +13,7 @@ The Proxy configuration object must be included in the [API config](./API-Config
 | preserveHostHdr | boolean | If true, the gateway will copy the host HTTP header to the proxied express server. | false |
 | timeout | number | Configure a specific timeout for requests. Timed-out requests will respond with 504 status code and a X-Timeout-Reason header.  You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string| false |
 | disableStats | boolean | If true, disable the statistical data recording for request accesses. | false |
-| statsConfig | [StatsConfig](./StatsConfig) | Configurations for gateway stats. | false |
+| statsConfig | [StatsConfig](./StatsConfig) | Configurations for this API stats. | false |
 | limit | string | This sets the body size limit (default: 1mb). If the body size is larger than the specified (or default) limit, a 413 Request Entity Too Large error will be returned. See [bytes.js](https://www.npmjs.com/package/bytes) for a list of supported formats. | false |
 | memoizeHost | boolean | Defaults to true. When true, the host argument will be parsed on first request, and memoized for all subsequent requests. When false, host argument will be parsed on each request. | false |
 | disableParseReqBody | boolean | Allows you to control parsing the request body. Disabling body parsing is useful for large uploads where it would be inefficient to hold the data in memory. | false |
