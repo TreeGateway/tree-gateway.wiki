@@ -20,7 +20,7 @@
   - [Routing](Proxy)
 
 #### [Middlewares](./Middlewares):
-  - [Cors Handler](./Cors)
+  - [Cors Handler](./Cors-Handler)
   - [Request Filter](./Request-Filter)
   - [Request Interceptor](./Request-Interceptor)
   - [Response Interceptor](./Response-Interceptor)
