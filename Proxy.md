@@ -149,3 +149,7 @@ Example:
     }
 }
 ```
+
+gaps:
+ CLI commands pros middlewares
+ suportar no target uma funcao ou host... e nao apenas host
