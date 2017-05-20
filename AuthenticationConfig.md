@@ -134,3 +134,60 @@ Example:
 
 ## JWTAuthentication
 
+Configure authentication to use the [JWT](https://github.com/themikenicholson/passport-jwt) strategy.
+
+It support the following properties:
+
+| Property | Type | Description | Required |
+| -------- | ---- | ----------- | -------- |
+| secretOrKey | string | Is a string containing the secret (symmetric) or PEM-encoded public key (asymmetric) for verifying the token's signature. | true |
+| extractFrom | [JWTRequestExtractor](#jwtrequestextractor) | Defines how the JWT token will be extracted from request. | false |
+| issuer | string | If defined the token issuer (iss) will be verified against this value. | false |
+| audience | string | If defined, the token audience (aud) will be verified against this value. | false |
+| algorithms | string[] | List of strings with the names of the allowed algorithms. For instance, ["HS256", "HS384"]. | false |
+| ignoreExpiration | boolean | If true do not validate the expiration of the token. | false |
+| verify | string | A [middleware](./Auth-Verify) that check the credentials and call done with the authenticated user object. | false |
+
+
+The verify middleware should receive the following parameters:
+  - request: The user request.
+  - jwt_payload: Is an object literal containing the decoded JWT payload.
+  - done: Is a passport error first callback accepting arguments done(error, user, info)
+
+
+## JWTRequestExtractor
+
+Configure how the JWT token will be extracted from request.
+
+It support the following properties:
+
+| Property | Type | Description | Required |
+| -------- | ---- | ----------- | -------- |
+| header | string | The name of the header that contains the token. | false |
+| queryParam | string | The name of the param that contains the token. | false |
+| authHeader | string | The name of shcema used in Authorization header. Ex: 'JWT'. | false |
+| bodyField | string | The name of the form param that contains the token. | false |
+| cookie | string | The name of the cookie that contains the tolen. | false |
+
+
+Example:
+
+```json
+{
+    "authentication": {
+        "strategy": {
+            "jwt": {
+                "extractFrom": {
+                    "authHeader": "Bearer",
+                    "queryParam": "jwt"
+                },
+                "secretOrKey": "secret",
+                "algorithms": ["HS256", "HS384"],
+                "ignoreExpiration": true,
+                "verify": "verifyJwtUser"
+            }
+        } 
+    }
+}
+```
+
