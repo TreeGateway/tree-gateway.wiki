@@ -28,4 +28,4 @@ Or, for docker users:
 ```sh
 $ docker run --name tree-gateway -p 8000:8000 --link redis:redis -d tree-gateway
 ```
-Now, you can go to [Configuration](./Gateway-Configuration) step
+Now, you can go to [Configuration](./Gateway-Configuration) step.
