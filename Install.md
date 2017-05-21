@@ -1,6 +1,6 @@
 ## Requirements
 
-Tree Gateway uses a Redis database to store it's configurations and to manage all nodes of a cluster.
+Tree Gateway uses a Redis database to store it's configurations and to manage all nodes of it's cluster.
 
 So, if you don't have a [redis](https://redis.io/) database already running, install it before going further.
 
