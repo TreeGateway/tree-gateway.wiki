@@ -1,4 +1,4 @@
-An Authentication Middleware is a function than can instantiate any [passportjs](http://passportjs.org/) strategy to satisfy a custom authentication method.
+An Authentication Strategy middleware is a function than can instantiate any [passportjs](http://passportjs.org/) strategy to satisfy a custom authentication method.
 
 This functions receives a paramenter with any custom configurations you desire to pass when registering the middlware inside an API [Authentication](./AuthenticationConfig#authenticationstrategyconfig).
      
