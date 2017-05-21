@@ -25,7 +25,9 @@ Example:
     "throttling": [
         {
             "timeWindow": "one minute",
-            "max": 1,
+            "max": 100,
+            "delayAfter": 90,
+            "delay": "1 second",
             "group": ["Group1"],
             "keyGenerator": "myThrollingKeyMiddleware"
         }
