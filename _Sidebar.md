@@ -17,8 +17,8 @@
 
 #### [APIs Management](./APIs-Management):
   - [API Configuration](API-Configuration)
-  - [Routing](Proxy)
-  - [Authentication](AuthenticationConfig)
+    - [Routing (Proxy Config)](Proxy)
+    - [Authentication](AuthenticationConfig)
 
 #### [Middlewares](./Middlewares):
   - [Cors Handler](./Cors-Handler)
