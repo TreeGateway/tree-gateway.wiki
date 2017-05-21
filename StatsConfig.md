@@ -9,7 +9,7 @@ It support the following properties:
 
 
 ## GranularityConfig
-Configure the granularity of the stats collections
+Configure the granularity of the stats collections.
 
 It support the following properties:
 

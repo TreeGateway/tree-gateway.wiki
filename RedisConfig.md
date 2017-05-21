@@ -1,4 +1,4 @@
-Configure how the gateway will connect to its database (Redis). It is a required configuration in [tree-gateway.json](./tree-gateway.json) file and support the following properties:
+This configure how the gateway will connect to its database (Redis). It is a required configuration in [tree-gateway.json](./tree-gateway.json) file and support the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
@@ -12,7 +12,7 @@ It is important to observe that none of those properties are required, however, 
 ## RedisNodeConfig
 Configure a redis node where the gateway will connect. 
 
-support the following properties:
+It support the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
@@ -48,7 +48,7 @@ In this example above, gateway will use an environment variable called ```redis_
 
 Configure a redis using [sentinels](https://redis.io/topics/sentinel).
 
-support the following properties:
+It support the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
@@ -95,7 +95,7 @@ Example:
 ## RedisOptionsConfig
 Configure additional options to be passed to redis driver.
 
-support the following properties:
+It support the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
