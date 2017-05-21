@@ -1,4 +1,4 @@
-When tree-gateway starts, it uses the file [tree-gateway.json](./tree-gateway.json) to load the initial configuration needed. The most important one is the Redis database location (if your Redis is not configured with a default user/password you must also provide it). After this first step, the gateway can ask database for all the other configurations, including the installed middlewares and APIs.
+When tree-gateway starts, it uses the file [tree-gateway.json](./tree-gateway.json) to load the initial configuration needed. The most important one is the Redis database location (if your Redis is not configured with a default user/password you must also provide it). After this first step, the gateway can ask the database for all the other configurations, including the installed middlewares and APIs.
 
 The database store configurations for:
 
