@@ -1,5 +1,6 @@
 Configure authentication for API requests.
 
+Tree gateway uses [passportjs](http://passportjs.org/) to handle authentication.
 
 The Authentication configuration object must be included in the [API config](./API-Configuration) and supports the following properties:
 
