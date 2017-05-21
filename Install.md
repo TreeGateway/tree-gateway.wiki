@@ -1,10 +1,10 @@
 ## Requirements
 
-Tree Gateway uses a Redis database to store its configurations and to manage all nodes of a tree-gateway cluster.
+Tree Gateway uses a Redis database to store it's configurations and to manage all nodes of it's cluster.
 
-So, if don't have a [redis](https://redis.io/) database already running, install a new one before continue.
+So, if you don't have a [redis](https://redis.io/) database already running, install it before going further.
 
-For [docker](https://www.docker.com/) users, the easiest way to have a simple standalone redis running is just execute:
+For [docker](https://www.docker.com/) users, the easiest way to have a simple standalone redis is just running the following command:
 
 ```sh
 $ docker run -p 6379:6379 -d --name redis redis:3.0.7-alpine
@@ -15,12 +15,12 @@ $ docker run -p 6379:6379 -d --name redis redis:3.0.7-alpine
 ```sh
 $ npm install tree-gateway -g
 ```
-And now, you can run the gateway through the command:
+After this, you can run the gateway using the following command:
 
 ```sh
 $ treeGateway -c ./tree-gateway.json
 ```
-Where, the ```./tree-gateway.json``` file is the server config file that you must configure, according to [tree-gateway.json](./tree-gateway.json) syntax.
+The ```./tree-gateway.json``` file is the server config file that you must provide according to [tree-gateway.json](./tree-gateway.json) syntax.
 
 
 Or, for docker users:
@@ -28,4 +28,4 @@ Or, for docker users:
 ```sh
 $ docker run --name tree-gateway -p 8000:8000 --link redis:redis -d tree-gateway
 ```
-Now, you can go to [Configuration](./Gateway-Configuration) step
+Now, you can go to [Configuration](./Gateway-Configuration) step.
