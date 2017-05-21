@@ -19,6 +19,7 @@
   - [API Configuration](API-Configuration)
     - [Routing (Proxy Config)](Proxy)
     - [Authentication](AuthenticationConfig)
+    - [Throttling (Rate Limits)](ThrottlingConfig)
 
 #### [Middlewares](./Middlewares):
   - [Cors Handler](./Cors-Handler)
