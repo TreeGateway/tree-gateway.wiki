@@ -1,4 +1,4 @@
-Thins is the Server config descriptor, and support the following properties:
+This is the Server config descriptor. It support the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
