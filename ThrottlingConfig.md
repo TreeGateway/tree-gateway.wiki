@@ -6,7 +6,7 @@ The Throttling configuration object must be included in the [API config](./API-C
 | -------- | ---- | ----------- | -------- |
 | timeWindow | string or number | How long to keep records of requests in memory. You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string. Defaults to '1 minute' | false |
 | delayAfter | number | Max number of connections during timeWindow before starting to delay responses. | false |
-| delayMs | string or number | How long to delay the response, multiplied by (number of recent hits - delayAfter). You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string | false |
+| delay | string or number | How long to delay the response, multiplied by (number of recent hits - delayAfter). You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string | false |
 | max | number | Max number of connections during timeWindow before sending a 429 response. Defaults to 5. | false |
 | message | string | Error message returned when max is exceeded. Defaults to 'Too many requests, please try again later.' | false |
 | statusCode | number | HTTP status code returned when max is exceeded. Defaults to 429. | false |
