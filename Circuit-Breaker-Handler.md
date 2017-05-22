@@ -1,8 +1,8 @@
-A CircuitBreaker Handler middleware is a function called when circuitbreaker events occurs. The events cal be a state change('open' or 'close') or a request rejection due to a circuit 'open' state.
+A CircuitBreaker Handler middleware is a function called when circuitbreaker events occurs. The events cal be a state change(```'open'``` or ```'close'```) or a request rejection due to a circuit 'open' state.
 
 It receives the following parameters:
   - apiPath: The path being called to target API.
-  - event: The event that originated the call. Can be 'open', 'close' or 'rejected'.
+  - event: The event that originated the call. Can be ```'open'```, ```'close'``` or ```'rejected'```.
      
 Each middleware must be defined on its own .js file. 
 
