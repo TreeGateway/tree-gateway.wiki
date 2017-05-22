@@ -43,7 +43,7 @@ Example:
 }
 ```
 
-## ClientCacheConfig
+## ServerCacheConfig
 
 Configure the caching system to save copies of the proxied API responses into the Redis database.
 
