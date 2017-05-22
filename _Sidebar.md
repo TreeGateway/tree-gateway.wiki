@@ -20,6 +20,7 @@
     - [Routing (Proxy Config)](Proxy)
     - [Authentication](AuthenticationConfig)
     - [Throttling (Rate Limits)](ThrottlingConfig)
+    - [Cache](CacheConfig)
 
 #### [Middlewares](./Middlewares):
   - [Cors Handler](./Cors-Handler)
