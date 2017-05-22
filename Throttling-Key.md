@@ -17,7 +17,7 @@ module.exports = function (request) {
 
 The above function is the default function used as key generator for the throttling.
 
-You can configure a request interceptor middleware through: 
+You can configure a KeyGenerator middleware through: 
 
   - Admin Rest API: ```POST /midleware/interceptors/request```
   - SDK: ```sdk.middleware.addRequestInterceptor(name, fileName);```
