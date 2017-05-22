@@ -25,6 +25,8 @@
     - [Cache](CacheConfig)
       - [Client (Browser)](CacheConfig#clientcacheconfig)
       - [Server (Redis)](CacheConfig#servercacheconfig)
+    - [Circuit Breaker](CircuitBreakerConfig)
+    - [Cors](ApiCorsConfig)
 
 #### [Middlewares](./Middlewares):
   - [Cors Handler](./Cors-Handler)
