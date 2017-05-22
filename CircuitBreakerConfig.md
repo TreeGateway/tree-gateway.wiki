@@ -5,7 +5,7 @@ The Circuitbreaker configuration object must be included in the [API config](./A
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
 | timeout | string or number | Exceptions or calls exceeding the configured timeout increment a failure counter. You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string. Defaults to ```'30 seconds'```.| false |
-| resetTimeout | string or number | After the configured resetTimeout, the circuit breaker enters a Half-Open state. You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string. Defaults to ```'2 minutes'```.| false |
+| resetTimeout | string or number | After the configured resetTimeout, the circuit breaker enters a ```'half-open'``` state. You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string. Defaults to ```'2 minutes'```.| false |
 | maxFailures | number | When the failure counter reaches a maxFailures count, the breaker is tripped into ```'open'``` state. | false |
 | group | string[] | A list of [group](./API-Configuration#group) names that should be cached by this configuration. If not provided, everything will be cached. | false |
 | disableStats | boolean | If true, disable the statistical data recording for circuitbreaker events. | false |
