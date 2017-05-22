@@ -1,4 +1,4 @@
-**# Welcome to the Tree Gateway Wiki!**
+#### **Welcome to the Tree Gateway Wiki!**
 
 _The idea here is to guide you through each functionality of our project._
 
