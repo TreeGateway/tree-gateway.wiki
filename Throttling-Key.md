@@ -19,6 +19,6 @@ The above function is the default function used as key generator for the throttl
 
 You can configure a KeyGenerator middleware through: 
 
-  - Admin Rest API: ```POST /midleware/interceptors/request```
-  - SDK: ```sdk.middleware.addRequestInterceptor(name, fileName);```
-  - CLI: ```treeGatewayConfig middleware requestInterceptor -a <name> ./filename.js```
+  - Admin Rest API: ```POST /midleware/throttling/keyGenerators```
+  - SDK: ```sdk.middleware.addThrottlingKeyGenerator(name, fileName);```
+  - CLI: ```treeGatewayConfig middleware throttlingKeyGenerator -a <name> ./filename.js```
