@@ -9,7 +9,7 @@ It support the following properties:
 | allowedHeaders | string[] | Configures the Access-Control-Allow-Headers CORS header. (ex: ['Content-Type', 'Authorization']). If not specified, defaults to reflecting the headers specified in the request's Access-Control-Request-Headers header. | false |
 | exposedHeaders | string[] | Configures the Access-Control-Expose-Headers CORS header. (ex: ['Content-Range', 'X-Content-Range']). If not specified, no custom headers are exposed. | false |
 | credentials | boolean | Configures the Access-Control-Allow-Credentials CORS header. Set to true to pass the header, otherwise it is omitted. | false |
-| maxAge | string | Configures the Access-Control-Max-Age CORS header. Set to an [human-interval](https://www.npmjs.com/package/human-interval) string to pass the header, otherwise it is omitted. | false |
+| maxAge | string | Configures the Access-Control-Max-Age CORS header. You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string to pass the header, otherwise it is omitted. | false |
 | preflightContinue | boolean | Pass the CORS preflight response to the next handler. | false |
 
 

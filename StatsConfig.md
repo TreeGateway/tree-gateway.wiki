@@ -18,7 +18,7 @@ It support the following properties:
 | duration | string | The amout of time used to agregate the time series. | true |
 | ttl | string | Time to live for each time serie. | true |
 
-Both properties here are expressed using [human-interval](https://www.npmjs.com/package/human-interval).
+You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string to configure both of thos properties.
 
 Example:
 
