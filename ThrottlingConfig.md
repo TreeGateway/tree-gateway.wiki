@@ -13,7 +13,7 @@ The Throttling configuration object must be included in the [API config](./API-C
 | headers | boolean | If true, enable header to show request limit and current usage. | false |
 | keyGenerator | string | The name of an installed ```'throttling/keyGenerators'``` [middleware function](./Throttling-Key), called to identify the source of the request. By default user IP address (req.ip) is used as key. | false |
 | skip | string | The name of an installed ```'throttling/skip'``` [middleware function](./Throttling-Skip), called to verify if the throttling engine should not intercept some requests. | false |
-| handler | string | The name of an installed ```'throttling/handlers'``` [middleware function](./Throttling-Handler), called once the max limit is exceeded. | false |
+| handler | string | The name of an installed ```'throttling/handlers'``` [middleware function](./Throttling-Handler), called when the max limit is exceeded. | false |
 | group | string[] | A list of [group](./API-Configuration#group) names that should be controlled by this engine. If not provided, everything will be controlled. | false |
 | disableStats | boolean | If true, disable the statistical data recording for throttling events. | false |
 | statsConfig | [StatsConfig](./StatsConfig) | Configurations for the throttling stats. | false |
