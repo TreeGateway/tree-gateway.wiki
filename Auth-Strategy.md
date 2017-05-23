@@ -26,7 +26,7 @@ module.exports = function (authConfig) {
 }; 
 ```
 
-Just to clarify, If you configure authentication os your API like:
+For instance, if you configure the authentication of your API like:
 ```json
 {
     "authentication": {
