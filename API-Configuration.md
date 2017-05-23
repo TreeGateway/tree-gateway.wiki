@@ -45,7 +45,7 @@ Assuming that your gateway is running on ```http://localhost:8000```.
 
 ## Group
 
-Groups allow you to organize your configurations. They can be referenced by other API configurations, like throttling, cache (and so on) to define behaviors that only apply to a specific set of endpoints.
+Groups allow you to organize your configurations. They can be referenced by other API configurations, like throttling, cache (and others) to define behaviors that only apply to a specific set of endpoints.
 
 The Group configuration supports the following properties:
 
