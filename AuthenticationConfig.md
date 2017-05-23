@@ -26,7 +26,7 @@ It supports the following properties:
 | ```<custom>``` | any | Define your own custom strategy. | false |
 
 
-It is possible to use one of the pre defined authentication strategis, or to define your own, using a [middleware](./Auth-Strategy).
+It is possible to use one of the pre defined authentication strategies, or to define your own, using a [middleware](./Auth-Strategy).
 Example (JWT):
 ```json
 {
@@ -59,7 +59,7 @@ Example (Custom):
     }}
 ```
 
-The custom example above will use a [middleware](./Auth-Strategy) named ```myJwtStrategy```, that must be installed, to perform the authentication. The object configurated will be passed as parameter to the middleware initialization function:
+The custom example above will use a [middleware](./Auth-Strategy) named ```myJwtStrategy```, that must be installed to perform the authentication. The object configurated will be passed as parameter to the middleware initialization function:
 
 ```json
 {
@@ -71,7 +71,7 @@ Note that you can pass anything you need here.
 
 ## BasicAuthentication
 
-Configure authentication to use the [http basic](https://github.com/jaredhanson/passport-http) strategy.
+Configure a authentication to use the [http basic](https://github.com/jaredhanson/passport-http) strategy.
 
 It support the following properties:
 
@@ -102,7 +102,7 @@ Example:
 
 ## LocalAuthentication
 
-Configure authentication to use the [local](https://github.com/jaredhanson/passport-local) strategy.
+Configure a authentication to use the [local](https://github.com/jaredhanson/passport-local) strategy.
 
 It support the following properties:
 
@@ -135,7 +135,7 @@ Example:
 
 ## JWTAuthentication
 
-Configure authentication to use the [JWT](https://github.com/themikenicholson/passport-jwt) strategy.
+Configure a authentication to use the [JWT](https://github.com/themikenicholson/passport-jwt) strategy.
 
 It support the following properties:
 
