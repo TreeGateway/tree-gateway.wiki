@@ -10,7 +10,7 @@ It supports the following properties:
 ## HttpConfig
 
 Configurations for HTTP listener.
-It support the following properties:
+It supports the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
