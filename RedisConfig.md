@@ -1,4 +1,4 @@
-This configure how the gateway will connect to its database (Redis). It is a required configuration in [tree-gateway.json](./tree-gateway.json) file and support the following properties:
+This will configure how the gateway will connect to the Redis database. It is a required configuration in [tree-gateway.json](./tree-gateway.json) file and supports the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
@@ -12,7 +12,7 @@ It is important to observe that none of those properties are required, however, 
 ## RedisNodeConfig
 Configure a redis node where the gateway will connect. 
 
-It support the following properties:
+It supports the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
@@ -20,7 +20,7 @@ It support the following properties:
 | port | string or number | The port of the redis node. | false |
 | password | string | The password to connect on the redis node. | false |
 
-If not provided, the port 6379 will be used as default.
+If none of these are provided, the port 6379 will be used as default.
 
 Example:
 ```json
@@ -42,13 +42,13 @@ You can write the values for these properties between ```{``` and ```}```, to in
     }
 }
 ```
-In this example above, gateway will use an environment variable called ```redis_hostname``` to find out the name of the redis host and ```redis_port``` as the redis connection port.
+In this example above, the gateway will use an environment variable called ```redis_hostname``` to find out the name of the redis host and ```redis_port``` as the redis connection port.
 
 ## RedisSentinelConfig
 
 Configure a redis using [sentinels](https://redis.io/topics/sentinel).
 
-It support the following properties:
+It supports the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
@@ -95,7 +95,7 @@ Example:
 ## RedisOptionsConfig
 Configure additional options to be passed to redis driver.
 
-It support the following properties:
+It supports the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
