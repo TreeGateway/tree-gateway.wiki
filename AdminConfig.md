@@ -33,7 +33,7 @@ It support the following properties:
 | path | string | The path where deploy the docs. | true |
 | host | string | The hostname where swagger will point the operations. | false |
 
-If the host is not provided, the swagger file will point all operations the hostname of the machine running the service.
+If the host is not provided, the swagger file will point all operations to the hostname of the machine running the service.
 
 Example:
 ```json
