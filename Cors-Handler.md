@@ -1,5 +1,5 @@
 A Cors middleware is a function that receives the following parameters:
-  - origin: tthe origin extracted from request.
+  - origin: the origin extracted from request.
   - callback: A callback function, following the convention: callback(error, value). The returned value is a boolean informing if origin is allowed.
 
 Each filter must be defined on its own .js file. 
