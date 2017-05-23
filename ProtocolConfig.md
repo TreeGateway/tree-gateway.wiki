@@ -1,6 +1,6 @@
 Configure a protocol to be used by [Tree-Gateway](./gatewayconfig) or by the [Gateway Admin API](./AdminConfig).
 
-It support the following properties:
+It supports the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
@@ -19,7 +19,7 @@ It support the following properties:
 ## HttpsConfig
 
 Configurations for HTTPS listener.
-It support the following properties:
+It supports the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
