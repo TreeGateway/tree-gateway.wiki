@@ -1,4 +1,4 @@
-A Throttling KeyGenerator middleware is a function that creates a key for the throttling engine identify the source of the request. It receives the following parameters:
+A Throttling KeyGenerator middleware is a function that creates a key for the throttling engine to identify the source of the request. It receives the following parameters:
 
   - request: The request received by the Gateway from the user.
      
