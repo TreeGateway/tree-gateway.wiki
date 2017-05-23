@@ -3,7 +3,7 @@ To create a new API, you can:
   - Call sdk.apis.addApi, when using Node SDK, or
   - Call CLI command ```$ treeGatewayConfig -u <userName> -p <password> -s <swaggerURI> apis --add ./myApi.json```
 
-No matters which method you are using to configure the API. You will need provide an API configuration object that has the following properties:
+No matters which method you are using to configure the API, you will need to provide an API configuration object that has the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
@@ -45,7 +45,7 @@ Assuming that your gateway is running on ```http://localhost:8000```.
 
 ## Group
 
-Groups allow you to organize your configurations. They can be referenced by other API configurations, like throttling, cache etc to define behaviors that only apply to a specific set of endpoints.
+Groups allow you to organize your configurations. They can be referenced by other API configurations, like throttling, cache (and so on) to define behaviors that only apply to a specific set of endpoints.
 
 The Group configuration supports the following properties:
 
@@ -113,4 +113,4 @@ Example:
 }
 ```
 
-This example show how to use groups to define rules for the proxy engine allow or deny requests that should target the configured API.
+This example show how to use groups to define rules for the proxy engine allowing or denying requests that should target the configured API.
