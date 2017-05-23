@@ -1,9 +1,9 @@
 A Response Interceptor is a function that receives the following parameters:
-  - originalResponse:  The response received from the destination API.
+  - originalResponse:  the response received from the destination API.
   - data: the body of the responsed received from the destination API.
   - request: the request received by gateway from the client.
   - response: the response to be sent by the gateway to the client.
-  - callback: A callback function, following the convention: callback(error, value). Where value will be the new response body
+  - callback: A callback function, following the convention: callback(error, value). The value entered will be the new response body.
      
 Each interceptor must be defined on its own .js file. 
 
