@@ -14,9 +14,9 @@ The Cache configuration object must be included in the [API config](./API-Config
 
 ## ClientCacheConfig
 
-Configure HTTP response headers to make the client browsers keep a cache for configured resources.
+Configure HTTP response headers to make the client browsers keeping a cache for configured resources.
 
-It supports the following properties:
+It support the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
@@ -47,7 +47,7 @@ Example:
 
 Configure the caching system to save copies of the proxied API responses into the Redis database.
 
-It supports the following properties:
+It support the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
