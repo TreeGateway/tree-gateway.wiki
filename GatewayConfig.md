@@ -12,7 +12,7 @@ It support the following properties:
 | monitor | [MonitorConfig](./MonitorConfig)[] | Create monitors to actively collect some stats. | false |
 | admin | [AdminConfig](./AdminConfig) | If provided, Configure the admin service for the gateway. | false |
 | cors | [CorsConfig](./CorsConfig) | Configure default [cors](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS) support for API requests.  It can be configured also in the API configuration. | false |
-
+| timeout | string or number | Configure a timeout for the gateway http.Server. You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string. Defaults to 'one minute'.| false |
 Example:
 ```json
 {
