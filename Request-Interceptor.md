@@ -1,4 +1,4 @@
-A Request Interceptor is a function that receives two request objects as parameters. Both of them follow the [express](http://expressjs.com) contract for the request object.
+A Request Interceptor is a function that receives two [request](https://nodejs.org/api/http.html#http_class_http_clientrequest) objects as parameters. 
 
   - The first parameter represents the request that is being created by the proxy engine targeting the destination API.
   - The second parameter represents the request received by the gateway from the client.
