@@ -6,7 +6,6 @@ The Proxy configuration object must be included in the [API config](./API-Config
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
 | target | [Target](#target) | The target of the proxied API. | true |
-| https | boolean | If set to true, will enforce the requests to the API target to use HTTPS protocol. If the [target](#target) property already define a protocol, this option is ignored. | false |
 | supressViaHeader | boolean | Tree Gateway adds a ```Via``` header on response by default. Yhis option can be used to disable it. | false |
 | filter | [Filter](#filter)[] | A List of request filters to be added, in order, to the request pipeline. | false |
 | interceptor | [Interceptors](#interceptors)| Configure request and response interceptors to be added to the request pipeline. | false |
@@ -31,40 +30,12 @@ It supports the following properties:
 | allow | string[] | A list of [group](./API-Configuration#group) names that is allowed to access the target API. | false |
 | deny | string[] | A list of [group](./API-Configuration#group) names that is not allowed to access the target API. | false |
 
-You can force the protocol to be used on target host connection, as:
-
-```json
-{
-    "proxy": {
-        "target": {
-            "host": "http://httpbin.org"
-        }
-    }
-}
-```
-
-Or you can leave the decision for the gateway:
-
-```json
-{
-    "proxy": {
-        "target": {
-            "host": "httpbin.org"
-        }
-    }
-}
-```
-
-So the gateway will use the same protocol used to access the gateway for the request to the target.
-
-If you want to force https for the target API request, use the https option.
-
 Example:
 ```json
 {
     "proxy": {
         "target": {
-            "host": "http://httpbin.org",
+            "host": "httpbin.org",
             "allow": ["Group1"],
             "deny": ["Group2"]
         },
