@@ -14,9 +14,9 @@ The Proxy configuration object must be included in the [API config](./API-Config
 | timeout | string or number | Configure a specific timeout for requests. Timed-out requests will respond with 504 status code and a X-Timeout-Reason header.  You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string| false |
 | disableStats | boolean | If true, disable the statistical data recording for request accesses. | false |
 | statsConfig | [StatsConfig](./StatsConfig) | Configurations for this API stats. | false |
-| limit | string | This sets the body size limit (default: 1mb). If the body size is larger than the specified (or default) limit, a 413 Request Entity Too Large error will be returned. See [bytes.js](https://www.npmjs.com/package/bytes) for a list of supported formats. | false |
-| memoizeHost | boolean | Defaults to true. When true, the host argument will be parsed on first request, and memoized for all subsequent requests. When false, host argument will be parsed on each request. | false |
-| disableParseReqBody | boolean | Allows you to control parsing the request body. Disabling body parsing is useful for large uploads where it would be inefficient to hold the data in memory. | false |
+| limit | string | This sets the body size limit (default: 1mb). If the body size is larger than the specified (or default) limit, a 413 Request Entity Too Large error will be returned. See [bytes.js](https://www.npmjs.com/package/bytes) for a list of supported formats. This option is ignored if parseReqBody is false. | false |
+| parseReqBody | boolean | Allows you to control when to parse the request body. Just enable it if you need to access the ```request.body``` inside a proxy middleware, like a ```filter``` or ```interceptor```. If disabled, the request is streamed to the target API, increasing performance. Defaults to false. | false |
+| parseResBody | boolean | Allows you to control when to parse the response data. Just enable it if you need to access the ```response body``` inside a proxy ```response interceptor``` middleware. If disabled, the response is streamed from the target API, increasing performance. Defaults to false.| false |
 
 
 ## Target
