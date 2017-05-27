@@ -6,6 +6,7 @@ The Proxy configuration object must be included in the [API config](./API-Config
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
 | target | [Target](#target) | The target of the proxied API. | true |
+| httpAgent | [HttpAgent](#httpagent) | Configure the [http.Agent](https://nodejs.org/api/http.html#http_class_http_agent) used by proxy requests. | false |
 | supressViaHeader | boolean | Tree Gateway adds a ```Via``` header on response by default. Yhis option can be used to disable it. | false |
 | filter | [Filter](#filter)[] | A List of request filters to be added, in order, to the request pipeline. | false |
 | interceptor | [Interceptors](#interceptors)| Configure request and response interceptors to be added to the request pipeline. | false |
@@ -41,6 +42,39 @@ Example:
         },
         "timeout": "five seconds"
     }    
+}
+```
+
+## HttpAgent
+
+Configure the [http.Agent](https://nodejs.org/api/http.html#http_class_http_agent) used by proxy requests. 
+
+Can have the following properties:
+| Property | Type | Description | Required |
+| -------- | ---- | ----------- | -------- |
+| keepAlive | boolean | Keep sockets around in a pool to be used by other requests in the future. Defaults to true. | fasle |
+| keepAliveTime | string or number | When using HTTP KeepAlive, how often to send TCP KeepAlive packets over sockets being kept alive. You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string. Default = ```'one second'```. Only relevant if keepAlive is set to true. | fasle |
+| freeSocketKeepAliveTimeout | string or number | Sets the free socket to timeout after freeSocketKeepAliveTimeout milliseconds of inactivity on the free socket. You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string. Default is ```'15 seconds'```. Only relevant if keepAlive is set to true. | fasle |
+| timeout | string or number | Sets the working socket to timeout after timeout milliseconds of inactivity on the working socket. You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string. Default is freeSocketKeepAliveTimeout * 2. | fasle |
+| maxSockets | number | Maximum number of sockets to allow per host. Default = Infinity. | fasle |
+| maxFreeSockets | number | Maximum number of sockets to leave open in a free state. Only relevant if keepAlive is set to true. Default = 256. | fasle |
+
+Example:
+```json
+{
+    "proxy": {
+        "target": {
+            "host": "http://localhost:9000"
+        },
+        "httpAgent": {
+            "keepAlive": true,
+            "keepAliveTime": "one second",
+            "freeSocketKeepAliveTimeout": "30 seconds",
+            "maxFreeSockets": 10,
+            "maxSockets": 200,
+            "timeout": "one minute"
+        }
+    }
 }
 ```
 
