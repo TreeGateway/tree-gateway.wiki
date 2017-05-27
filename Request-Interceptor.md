@@ -9,20 +9,23 @@ Example:
 
 ```javascript
 /**
- * Where proxyReq and originalReq are request objects that follows the [express](http://expressjs.com) contract.
+ * Where proxyReq and userlReq are request objects created by [http](https://nodejs.org/api/http.html) module.
  * @param proxyReq the request that is being created by the proxy engine targeting the destination API.
- * @param originalReq the request received by the gateway from the client.
+ * @param userlReq the request received by the gateway from the client.
  */
-module.exports = function(proxyReq, originalReq) {
+module.exports = function(proxyReq, userlReq) {
    // you can update headers
    proxyReq.headers['Content-Type'] = 'text/html';
    // you can change the method
    proxyReq.method = 'GET';
    // you can munge the bodyContent.
-   proxyReq.bodyContent = proxyReq.bodyContent.replace(/losing/, 'winning!');
+   proxyReq.body = proxyReq.body.toString().replace(/losing/, 'winning!');
    return proxyReq;
 };
 ```
+Note that to be able to access the request body, you must set the ```parseReqBody``` to ```true``` on the [proxy](./Proxy) config.
+
+
 
 You can configure a request interceptor middleware through: 
 

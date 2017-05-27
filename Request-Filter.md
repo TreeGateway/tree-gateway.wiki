@@ -1,4 +1,4 @@
-A Filter is a function that receives the request and the response object from express and must return a boolean value to inform if the given request should target the destination API or if it should be ignored.
+A Filter is a function that receives the [request](https://nodejs.org/api/http.html#http_class_http_clientrequest) and the [response](https://nodejs.org/api/http.html#http_class_http_serverresponse) object from the gateway and must return a boolean value to inform if the given request should target the destination API or if it should be ignored.
      
 Each filter must be defined on its own .js file. 
 
@@ -6,10 +6,10 @@ Example:
 
 ```javascript
 /**
- * Where request and response are the original request and response objects created by [express](http://expressjs.com)
+ * Where request and response are the original request and response objects created by [http](https://nodejs.org/api/http.html) module.
  */
 module.exports = function (request, response) {
-  return true;
+  return req.query.denyParam !== '1';
 };
 ```
 
