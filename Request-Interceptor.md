@@ -19,7 +19,7 @@ module.exports = function(proxyReq, userReq) {
    // you can change the method
    proxyReq.method = 'GET';
    // you can munge the bodyContent.
-   proxyReq.body = proxyReq.body.toString().replace(/losing/, 'winning!');
+   proxyReq.body = userReq.body.toString().replace(/losing/, 'winning!');
 };
 ```
 Note that to be able to access the request body, you must set the ```parseReqBody``` to ```true``` on the [proxy](./Proxy) config.
