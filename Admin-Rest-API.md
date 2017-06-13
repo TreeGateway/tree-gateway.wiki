@@ -1,4 +1,4 @@
-It is important that you enable the ["admin"](./AdminConfig) service in the ["gateway"](./gatewayconfig) property of your [tree-gateway.json](./tree-gateway.json) file. If you do not enable it, no configuration can be done through this gateway instance.
+It is important that you enable the ["admin"](./AdminConfig) service in the ["gateway"](./gatewayconfig) property of your [tree-gateway Config File](./tree-gateway-Config-File) file. If you do not enable it, no configuration can be done through this gateway instance.
 
 The following configuration enables the admin service to listen, via ```https```, the port ```8001``` and expose the API docs on path ```https://localhost:8001/api-docs```:
 

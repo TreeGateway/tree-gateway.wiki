@@ -1,4 +1,4 @@
-This will configure how the gateway will connect to the Redis database. It is a required configuration in [tree-gateway.json](./tree-gateway.json) file and supports the following properties:
+This will configure how the gateway will connect to the Redis database. It is a required configuration in [tree-gateway Config File](./tree-gateway-Config-File) and supports the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |

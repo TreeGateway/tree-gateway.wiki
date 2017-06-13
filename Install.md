@@ -20,7 +20,7 @@ After this, you can run the gateway using the following command:
 ```sh
 $ treeGateway -c ./tree-gateway.json
 ```
-The ```./tree-gateway.json``` file is the server config file that you must provide according to [tree-gateway.json](./tree-gateway.json) syntax.
+The ```./tree-gateway.json``` file is the server config file that you must provide according to [tree-gateway Config File](./tree-gateway-Config-File) syntax.
 
 
 Or, for docker users:

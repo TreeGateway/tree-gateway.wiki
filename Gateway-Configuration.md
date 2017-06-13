@@ -1,4 +1,4 @@
-When tree-gateway starts, it uses the file [tree-gateway.json](./tree-gateway.json) to load the initial configuration needed. The most important one is the Redis database location. After this first step, the gateway can ask the database for all the other configurations, such as:
+When tree-gateway starts, it uses the [tree-gateway Config File](./tree-gateway-Config-File) to load the initial configuration needed. The most important one is the Redis database location. After this first step, the gateway can ask the database for all the other configurations, such as:
 
   - **the gateway itself** - which kind os services are enabled / monitors / protocols and ports for the listening services / loggers etc;
   - **the admin users** - Who can access the configuration services;
