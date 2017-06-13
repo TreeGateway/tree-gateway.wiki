@@ -1,6 +1,6 @@
 #### [Install Gateway](./Install):
 #### [Gateway Configuration](./Gateway-Configuration):
-  - [tree-gateway.json](tree-gateway.json)
+  - [tree-gateway Config File](tree-gateway-Config-File)
     - [RedisConfig](RedisConfig)
     - [GatewayConfig](gatewayconfig)
       - [ProtocolConfig](ProtocolConfig)
