@@ -31,6 +31,13 @@ Example:
     }
 }
 ```
+or
+```yml
+database:
+    standalone:
+        host: "localhost"
+        port: 6379
+```
 
 You can write the values for these properties between ```{``` and ```}```, to inform to the gateway that an environment variable should be used:
 
@@ -42,6 +49,14 @@ You can write the values for these properties between ```{``` and ```}```, to in
     }
 }
 ```
+or
+```yml
+database:
+    standalone:
+        host: "{redis_hostname}"
+        port: "{redis_port}"
+```
+
 In this example above, the gateway will use an environment variable called ```redis_hostname``` to find out the name of the redis host and ```redis_port``` as the redis connection port.
 
 ## RedisSentinelConfig
@@ -72,6 +87,16 @@ Example:
 }
 ```
 
+or
+```yml
+database:
+  sentinel:
+    name: redis1
+    nodes:
+    - host: localhost
+      port: 6379
+```
+
 ## Redis Cluster
 Configure a list of start nodes for a redis [cluster](https://redis.io/topics/cluster-tutorial). You don't need to provide all cluster nodes. The gateway will use this start list and discover the cluster automatically. 
 
@@ -92,6 +117,18 @@ Example:
     }
 }
 ```
+
+or 
+
+```yml
+database:
+  cluster:
+  - host: host1
+    port: 6379
+  - host: host2
+    port: 6379
+```
+
 ## RedisOptionsConfig
 Configure additional options to be passed to redis driver.
 
@@ -118,4 +155,16 @@ Example:
         }
     }
 }
+```
+
+or 
+
+```yml
+rootPath: "."
+database:
+  standalone:
+    host: "{REDIS_PORT_6379_TCP_ADDR}"
+    port: "{REDIS_PORT_6379_TCP_PORT}"
+  options:
+    db: 1
 ```
