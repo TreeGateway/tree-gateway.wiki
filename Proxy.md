@@ -16,7 +16,6 @@ The Proxy configuration object must be included in the [API config](./API-Config
 | statsConfig | [StatsConfig](./StatsConfig) | Configurations for this API stats. | false |
 | limit | string | This sets the body size limit (default: 1mb). If the body size is larger than the specified (or default) limit, a 413 Request Entity Too Large error will be returned. See [bytes.js](https://www.npmjs.com/package/bytes) for a list of supported formats. This option is ignored if parseReqBody is false. | false |
 | parseReqBody | boolean | Allows you to control when to parse the request body. Just enable it if you need to access the ```request.body``` inside a proxy middleware, like a ```filter``` or ```interceptor```. If disabled, the request is streamed to the target API, increasing performance. Defaults to false. | false |
-| parseResBody | boolean | Allows you to control when to parse the response data. Just enable it if you need to access the ```response body``` inside a proxy ```response interceptor``` middleware. If disabled, the response is streamed from the target API, increasing performance. Defaults to false.| false |
 
 
 ## Target
@@ -43,6 +42,19 @@ Example:
         "timeout": "five seconds"
     }    
 }
+```
+
+or 
+
+```yml
+proxy:
+  target:
+    host: httpbin.org
+    allow:
+    - Group1
+    deny:
+    - Group2
+  timeout: five seconds
 ```
 
 ## HttpAgent
@@ -78,6 +90,21 @@ Example:
 }
 ```
 
+or 
+
+```yml
+proxy:
+  target:
+    host: http://localhost:9000
+  httpAgent:
+    keepAlive: true
+    keepAliveTime: one second
+    freeSocketKeepAliveTimeout: 30 seconds
+    maxFreeSockets: 10
+    maxSockets: 200
+    timeout: one minute
+```
+
 ## Filter
 
 Configure  [request filters](./Request-Filter) to the request pipeline. If you configure more than one filter, they are all applied following the same order as defined here into this list.
@@ -109,6 +136,22 @@ Example:
         "timeout": 5000
     }
 }
+```
+
+or 
+
+```yml
+proxy:
+  target:
+    host: http://httpbin.org
+  filter:
+  - name: myCustomFilter
+    group:
+    - Group1
+  - name: mySecondFilter
+    group:
+    - Group2
+  timeout: 5000
 ```
 
 ## Interceptors
@@ -153,4 +196,22 @@ Example:
         "timeout": 5000
     }
 }
+```
+or 
+```yml
+proxy:
+  target:
+    host: http://httpbin.org
+  interceptor:
+    request:
+    - name: myRequestInterceptor
+      group:
+      - Group1
+    - name: mySecondRequestInterceptor
+    response:
+    - name: myResponseInterceptor
+    - name: SecondInterceptor
+      group:
+      - Group1
+  timeout: 5000
 ```
