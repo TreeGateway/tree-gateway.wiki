@@ -24,7 +24,7 @@ It support the following properties:
 | enableAll | boolean | If true, enable all origins to make cors requests. | false |
 | disableAll | boolean | If true, disable all origins to make cors requests. | false |
 | allow | [CorsOriginConfig](#corsoriginconfig)[] | Specify which origins are allowed. | false |
-| dynamic | string | The name of an installed ```'cors'``` [middleware function](./Cors-Handler), called to resolve if the request should be allowed. | false |
+| middleware | string | The name of an installed ```'cors'``` [middleware function](./Cors-Handler), called to resolve if the request should be allowed. | false |
 
 All of those properties are optional, but one (and only one) of them must be present in the configuration object.
 
