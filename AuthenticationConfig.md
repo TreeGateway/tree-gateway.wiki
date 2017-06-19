@@ -80,7 +80,7 @@ Example:
 }
 ```
 
-## LocalAuthentication
+### Local
 
 Configure a authentication to use the [local](https://github.com/jaredhanson/passport-local) strategy.
 
@@ -116,7 +116,7 @@ Example:
 }
 ```
 
-## JWTAuthentication
+### JWT
 
 Configure a authentication to use the [JWT](https://github.com/themikenicholson/passport-jwt) strategy.
 
@@ -139,7 +139,7 @@ The verify middleware should receive the following parameters:
   - done: Is a passport error first callback accepting arguments done(error, user, info)
 
 
-## JWTRequestExtractor
+#### JWTRequestExtractor
 
 Configure how the JWT token will be extracted from request.
 
