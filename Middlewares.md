@@ -14,7 +14,7 @@ module.exports = function (request, response) {
 };
 ```
 
-Sometimes, your middlewares can need to receive a parameters to be initialized. Those middlewares need to be exported as a function that receives the option parameter and return the initialized middleware, as:
+Sometimes, your middlewares can need to receive parameters to be initialized. Those middlewares need to be exported as a function that receives the option parameter and return the initialized middleware, as:
 
 ```javascript
 module.exports = function(options) {
