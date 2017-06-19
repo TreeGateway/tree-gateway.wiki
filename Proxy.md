@@ -62,6 +62,7 @@ proxy:
 Configure the [http.Agent](https://nodejs.org/api/http.html#http_class_http_agent) used by proxy requests. 
 
 Can have the following properties:
+
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
 | keepAlive | boolean | Keep sockets around in a pool to be used by other requests in the future. Defaults to true. | fasle |
@@ -113,7 +114,7 @@ Each Filter Configuration has the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
-| name | string | The Filter name. | true |
+| middleware | [MiddlewareConfig](./MiddlewareConfig) | The Filter configuration. | true |
 | group | string[] | A list of [group](./API-Configuration#group) names that should be filtered by this filter. If not provided, everything will be filtered. | false |
 
 Example:
@@ -125,11 +126,15 @@ Example:
         },
         "filter": [
             {
-                "name": "myCustomFilter",
+                "middleware": {
+                    "name": "myCustomFilter"
+                },
                 "group": ["Group1"]
             },
             {
-                "name": "mySecondFilter", 
+                "middleware": {
+                    "name": "mySecondFilter"
+                },
                 "group": ["Group2"]
             }
         ],
@@ -145,10 +150,12 @@ proxy:
   target:
     host: http://httpbin.org
   filter:
-  - name: myCustomFilter
+  - middleware:
+      name: myCustomFilter
     group:
     - Group1
-  - name: mySecondFilter
+  - middleware:
+      name: mySecondFilter
     group:
     - Group2
   timeout: 5000
@@ -173,7 +180,7 @@ It supports the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
-| name | string | The Interceptor name. | true |
+| middleware | [MiddlewareConfig](./MiddlewareConfig) | The Interceptor configuration. | true |
 | group | string[] | A list of [group](./API-Configuration#group) names that should be intercepted by this interceptor. If not provided, everything will be intercepted. | false |
 
 Example:
@@ -185,33 +192,55 @@ Example:
         },
         "interceptor": {
             "request": [
-                {"name":"myRequestInterceptor", "group": ["Group1"]},
-                {"name":"mySecondRequestInterceptor"}
+                {
+                    "middleware": {
+                        "name":"myRequestInterceptor"
+                    }, 
+                    "group": ["Group1"]
+                },
+                {
+                    "middleware": {
+                        "name":"mySecondRequestInterceptor"
+                    }
+                }
             ], 
             "response": [
-                {"name":"myResponseInterceptor"}, 
-                {"name":"SecondInterceptor", "group": ["Group1"]}
+                {
+                    "middleware": {
+                        "name":"myResponseInterceptor"}
+                    }, 
+                {
+                    "middleware": {
+                        "name":"SecondInterceptor"
+                    }, "group": ["Group1"]
+                }
             ] 
         },
         "timeout": 5000
     }
 }
 ```
-or 
+
+or
+
 ```yml
 proxy:
   target:
     host: http://httpbin.org
   interceptor:
     request:
-    - name: myRequestInterceptor
+    - middleware:
+        name: myRequestInterceptor
       group:
       - Group1
-    - name: mySecondRequestInterceptor
+    - middleware:
+        name: mySecondRequestInterceptor
     response:
-    - name: myResponseInterceptor
-    - name: SecondInterceptor
+    - middleware:
+        name: myResponseInterceptor
+    - middleware:
+        name: SecondInterceptor
       group:
       - Group1
   timeout: 5000
-```
+  ```
