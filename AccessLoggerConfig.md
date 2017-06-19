@@ -27,3 +27,18 @@ Example:
     }
 }
 ```
+
+or 
+
+```yml
+accessLogger:
+  msg: 'HTTP {{req.method}} - {{res.statusCode}} - {{req.url}} ({{res.responseTime}}ms) '
+  console:
+    timestamp: true
+    colorize: true
+  file:
+    timestamp: true
+    json: false
+    prettyPrint: true
+    outputDir: "./logs"
+```

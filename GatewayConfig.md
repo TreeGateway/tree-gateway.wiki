@@ -65,3 +65,39 @@ Example:
     }
 } 
 ```
+
+or 
+
+```yml
+gateway:
+  protocol:
+    http:
+      listenPort: 8000
+  admin:
+    protocol:
+      http:
+        listenPort: 8001
+    accessLogger:
+      msg: 'HTTP {{req.method}} - {{res.statusCode}} - {{req.url}} ({{res.responseTime}}ms)'
+      console:
+        timestamp: true
+        colorize: true
+    userService:
+      jwtSecret: secret
+  logger:
+    level: info
+    console:
+      colorize: true
+    file:
+      timestamp: true
+      outputDir: "./logs"
+      json: false
+      prettyPrint: true
+  monitor:
+  - name: cpu
+    statsConfig:
+      granularity:
+        duration: 1 minute
+        ttl: 2 days
+
+```

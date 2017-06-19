@@ -32,3 +32,12 @@ Example:
     }
 }
 ```
+
+or
+
+```yml
+statsConfig:
+  granularity:
+    duration: 1 hour
+    ttl: 2 days
+```

@@ -42,3 +42,15 @@ Example:
     }
 }
 ```
+
+or 
+
+```yml
+protocol:
+  http:
+    listenPort: 8000
+  https:
+    listenPort: 8001
+    privateKey: "./server.key"
+    certificate: "./server.crt"
+```

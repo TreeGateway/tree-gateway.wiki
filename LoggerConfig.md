@@ -72,3 +72,18 @@ Example:
     }
 }
 ```
+
+or 
+
+```yml
+logger:
+  level: info
+  console:
+    level: error
+    colorize: true
+  file:
+    timestamp: true
+    outputDir: "./logs"
+    json: false
+    prettyPrint: true
+```

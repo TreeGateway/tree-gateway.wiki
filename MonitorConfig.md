@@ -34,3 +34,19 @@ Example:
     ]
 }
 ```
+
+or 
+
+```yml
+monitor:
+- name: cpu
+  statsConfig:
+    granularity:
+      duration: 1 minute
+      ttl: 2 days
+- name: mem
+  statsConfig:
+    granularity:
+      duration: 1 minute
+      ttl: 2 days
+```
