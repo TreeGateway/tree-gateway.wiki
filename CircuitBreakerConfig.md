@@ -10,9 +10,9 @@ The Circuitbreaker configuration object must be included in the [API config](./A
 | group | string[] | A list of [group](./API-Configuration#group) names that should be cached by this configuration. If not provided, everything will be cached. | false |
 | disableStats | boolean | If true, disable the statistical data recording for circuitbreaker events. | false |
 | statsConfig | [StatsConfig](./StatsConfig) | Configurations for circuitbreaker stats. | false |
-| onOpen | string | The name of an installed ```'circuitbreaker'``` [middleware function](./Circuit-Breaker-Handler), called when the circuit move to ```'open'``` state. | false |
-| onClose | string | The name of an installed ```'circuitbreaker'``` [middleware function](./Circuit-Breaker-Handler), called when the circuit move to ```'close'``` state. | false |
-| onRejected | string | The name of an installed ```'circuitbreaker'``` [middleware function](./Circuit-Breaker-Handler), called when the circuit rejected (fast fail) a request. | false |
+| onOpen | [MiddlewareConfig](./MiddlewareConfig) | An installed ```'circuitbreaker'``` [middleware function](./Circuit-Breaker-Handler), called when the circuit move to ```'open'``` state. | false |
+| onClose | [MiddlewareConfig](./MiddlewareConfig) | An installed ```'circuitbreaker'``` [middleware function](./Circuit-Breaker-Handler), called when the circuit move to ```'close'``` state. | false |
+| onRejected | [MiddlewareConfig](./MiddlewareConfig) | An installed ```'circuitbreaker'``` [middleware function](./Circuit-Breaker-Handler), called when the circuit rejected (fast fail) a request. | false |
 | timeoutMessage | string | Message to be sent when an api call occurs in a timeout. Defaults to: ```'Operation timeout'```.| false |
 | timeoutStatusCode | number | Status code to be sent when an api call occurs in a timeout. Defaults to: ```504```.| false |
 | rejectMessage | string | Message to be sent when an api call is rejected because circuit is open. Defaults to: ```'Service unavailable'```.| false |
@@ -26,14 +26,18 @@ Example:
         "timeout": "45 seconds",
         "resetTimeout": "2 minutes and 30 seconds",
         "maxFailures": 10,
-        "onOpen": "myOpenHandler",
+        "onOpen": {
+            "name": "myOpenHandler"
+        },
         "group": ["Group1"]
     },
     {
         "timeout": "15 seconds",
         "resetTimeout": "2 minutes",
         "maxFailures": 10,
-        "onOpen": "myOpenHandler",
+        "onOpen": {
+            "name": "myOpenHandler"
+        },
         "group": ["Default"]
     }]
 }
