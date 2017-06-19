@@ -31,7 +31,8 @@ For instance, if you configure the authentication of your API like:
 {
     "authentication": {
         "strategy": {
-            "myJwtStrategy": {
+            "name": "myJwtStrategy",
+            "options": {
                 "secret": "secret"
             }
         }
