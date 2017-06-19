@@ -6,57 +6,34 @@ The Authentication configuration object must be included in the [API config](./A
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
-| strategy | [AuthenticationStrategyConfig](#authenticationstrategyconfig) | The strategy used for authentication. | true |
+| strategy | [MiddlewareConfig](./MiddlewareConfig) | The middleware that construct the strategy for authentication. | true |
 | group | string[] | A list of [group](./API-Configuration#group) names that should be authenticated by this authenticator. If not provided, everything will be authenticated. | false |
 | disableStats | boolean | If true, disable the statistical data recording for authentication events. | false |
 | statsConfig | [StatsConfig](./StatsConfig) | Configurations for the authentication stats. | false |
 
 
-## AuthenticationStrategyConfig
+## Pre defined Authentications
 
-Configure the strategy used for authentication.
-
-It supports the following properties:
-
-| Property | Type | Description | Required |
-| -------- | ---- | ----------- | -------- |
-| jwt | [JWTAuthentication](#jwtauthentication) | Strategy for JWT tokens. | false |
-| basic | [BasicAuthentication](#basicauthentication) | Strategy for HTTP Basic authentication. | false |
-| local | [LocalAuthentication](#localauthentication) | Strategy that use a local authentication. | false |
-| ```<custom>``` | any | Define your own custom strategy. | false |
-
+Tree gateway provides some middlewares already installed for most common authentication strategies:
+  - [Basic](#basic)
+  - [JWT](#jwt)
+  - [Local](#local)
 
 It is possible to use one of the pre defined authentication strategies, or to define your own, using a [middleware](./Auth-Strategy).
-Example (JWT):
-```json
-{
-    "authentication": {
-        "strategy": {
-            "jwt": {
-                "extractFrom": {
-                    "authHeader": "Bearer",
-                    "queryParam": "jwt"
-                },
-                "secretOrKey": "secret",
-                "algorithms": ["HS256", "HS384"],
-                "ignoreExpiration": true,
-                "verify": "verifyJwtUser"
-            }
-        } 
-    }
-}
 
-```
 Example (Custom):
+
 ```json
 {
     "authentication": {
         "strategy": {
-            "myJwtStrategy": {
+            "name": "myJwtStrategy",
+            "options": {
                 "secret": "secret"
             }
         }
-    }}
+    }
+}
 ```
 
 The custom example above will use a [middleware](./Auth-Strategy) named ```myJwtStrategy```, that must be installed to perform the authentication. The object configurated will be passed as parameter to the middleware initialization function:
@@ -69,15 +46,15 @@ The custom example above will use a [middleware](./Auth-Strategy) named ```myJwt
 
 Note that you can pass anything you need here.
 
-## BasicAuthentication
+### Basic
 
 Configure a authentication to use the [http basic](https://github.com/jaredhanson/passport-http) strategy.
 
-It support the following properties:
+It support the following option properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
-| verify | string | A [middleware](./Auth-Verify) that check the credentials and call done with the authenticated user object. | true |
+| verify | [MiddlewareConfig](./MiddlewareConfig) | A [middleware](./Auth-Verify) that check the credentials and call done with the authenticated user object. | true |
 
 
 The verify middleware should receive the following parameters:
@@ -91,8 +68,11 @@ Example:
 {
     "authentication": {
         "strategy": {
-            "basic": {
-                "verify": "verifyBasicUser"
+            "name": "basic",
+            "options": {
+                "verify": {
+                    "name": "verifyBasicUser"
+                }
             }
         },
         "group": ["Group1"]        
@@ -108,7 +88,7 @@ It support the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
-| verify | string | A [middleware](./Auth-Verify) that check the credentials and call done with the authenticated user object. | true |
+| verify | [MiddlewareConfig](./MiddlewareConfig) | A [middleware](./Auth-Verify) that check the credentials and call done with the authenticated user object. | true |
 | usernameField | string | The name of the form field that informs the username. Defaults to 'username' | false |
 | passwordField | string | The name of the form field that informs the password. Defaults to 'password' | false |
 
@@ -123,12 +103,15 @@ Example:
 {
     "authentication": {
         "strategy": {
-            "local": {
+            "name": "local", 
+            "options": {
                 "usernameField": "userid",
                 "passwordField": "passwd",
-                "verify": "verifyBasicUser"
+                "verify": {
+                    "name": "verifyBasicUser"
+                }
             }
-        }
+        }    
     }
 }
 ```
@@ -147,7 +130,7 @@ It support the following properties:
 | audience | string | If defined, the token audience (aud) will be verified against this value. | false |
 | algorithms | string[] | List of strings with the names of the allowed algorithms. For instance, ["HS256", "HS384"]. | false |
 | ignoreExpiration | boolean | If true do not validate the expiration of the token. | false |
-| verify | string | A [middleware](./Auth-Verify) that check the credentials and call done with the authenticated user object. | false |
+| verify | [MiddlewareConfig](./MiddlewareConfig) | A [middleware](./Auth-Verify) that check the credentials and call done with the authenticated user object. | false |
 
 
 The verify middleware should receive the following parameters:
@@ -177,7 +160,8 @@ Example:
 {
     "authentication": {
         "strategy": {
-            "jwt": {
+            "name": "jwt",
+            "options": {
                 "extractFrom": {
                     "authHeader": "Bearer",
                     "queryParam": "jwt"
@@ -185,7 +169,9 @@ Example:
                 "secretOrKey": "secret",
                 "algorithms": ["HS256", "HS384"],
                 "ignoreExpiration": true,
-                "verify": "verifyJwtUser"
+                "verify": {
+                    "name": "verifyJwtUser"
+                }
             }
         } 
     }
