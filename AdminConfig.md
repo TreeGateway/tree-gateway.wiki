@@ -76,3 +76,33 @@ Example:
     }
 }
 ```
+
+or 
+
+```yml
+admin:
+  protocol:
+    https:
+      listenPort: 8001
+      privateKey: "./server.key"
+      certificate: "./server.crt"
+  accessLogger:
+    msg: 'HTTP {{req.method}} - {{res.statusCode}} - {{req.url}} ({{res.responseTime}}ms) '
+    console:
+      timestamp: true
+      colorize: true
+    file:
+      timestamp: true
+      json: false
+      prettyPrint: true
+      outputDir: "./logs"
+  userService:
+    jwtSecret: secret
+  apiDocs:
+    path: api-docs
+    host: localhost
+  cors:
+    origin:
+      allow:
+      - value: "*"
+```

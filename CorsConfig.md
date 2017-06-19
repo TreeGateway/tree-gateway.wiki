@@ -38,7 +38,7 @@ Some examples:
     }]
 }
 ```
-or 
+and 
 ```json
 {
     "cors" : [{
@@ -56,6 +56,37 @@ or
     }]
 }
 ```
+
+or 
+
+```yml
+cors:
+- origin:
+    enableAll: true
+```
+
+and 
+
+```yml
+cors:
+- origin:
+    allow:
+      value: http://example1.com
+  methods:
+  - GET
+  - PUT
+  - POST
+  allowedHeaders:
+  - Content-Type
+  - Authorization
+- origin:
+    allow:
+      value: http://example2.com
+  methods:
+  - PUT
+  - POST
+```
+
 
 ## CorsOriginConfig
 
@@ -80,4 +111,14 @@ Example:
     }]
 }
 ```
+
+or 
+
+```yml
+cors:
+- origin:
+    allow:
+      regexp: "/example\\.com$/"
+```
+
 This example will reflect any request that is coming from an origin ending with "example.com".
