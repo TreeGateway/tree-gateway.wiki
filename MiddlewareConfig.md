@@ -44,3 +44,4 @@ middleware:
       name: verifyJwtUser
 ```
 
+Note that any middleware referenced needs to follow the insctructions defined [here](./Middlewares).
