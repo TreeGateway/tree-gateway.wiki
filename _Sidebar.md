@@ -20,6 +20,7 @@
     - [Routing (Proxy Config)](Proxy)
       - [Filter](Proxy#filter)
       - [Interceptors](Proxy#interceptors)
+      - [Pre Defined Middlewares](Routing-Middlewares)
     - [Authentication](AuthenticationConfig)
     - [Throttling (Rate Limits)](ThrottlingConfig)
     - [Cache](CacheConfig)
