@@ -4,8 +4,8 @@ Tree Gateway provides some pre defined interceptors:
 
 | Interceptor | Description |
 |------------ | ------------|
-|[responseBodyTransformer](#responsebodytransformer) | Allow [jsonata](http://jsonata.org/) expressions to transform response body.|
-|[requestBodyTransformer](#requestbodytransformer) | Allow [jsonata](http://jsonata.org/) expressions to transform request body.|
+|[responseBodyTransformer](#responsebodytransformer) | Use [jsonata](http://jsonata.org/) expressions to transform response body.|
+|[requestBodyTransformer](#requestbodytransformer) | Use [jsonata](http://jsonata.org/) expressions to transform request body.|
 
 ## responseBodyTransformer:
 
