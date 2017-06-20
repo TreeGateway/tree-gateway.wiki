@@ -244,3 +244,6 @@ proxy:
       - Group1
   timeout: 5000
   ```
+### Pre Defined Interceptors
+
+Tree Gateway provide some [interceptors](./RoutingMiddlewares) to performa common tasks like request or response body transformations
