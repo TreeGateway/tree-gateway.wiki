@@ -7,7 +7,9 @@ Tree Gateway provides some pre defined interceptors:
 |[responseBodyTransformer](#responsebodytransformer) | Allow [jsonata](http://jsonata.org/) expressions to transform response body.|
 |[requestBodyTransformer](#requestbodytransformer) | Allow [jsonata](http://jsonata.org/) expressions to transform request body.|
 
-## ResponseBodyTransformer:
+## responseBodyTransformer:
+
+This interceptor needs to receive an options object containing the [jsonata](http://jsonata.org/) expression to be applied for transformation.
 
 The following configuration maps all endpoints from ```http://httpbin.org``` and applies a transformation on the response for the operation ```GET``` on path ```/get``` (```GET http://httpbin.org/get```). 
 
