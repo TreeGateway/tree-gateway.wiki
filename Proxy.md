@@ -246,4 +246,4 @@ proxy:
   ```
 ### Pre Defined Interceptors
 
-Tree Gateway provide some [interceptors](./RoutingMiddlewares) to performa common tasks like request or response body transformations
+Tree Gateway provide some [interceptors](./Routing-Middlewares) to performa common tasks like request or response body transformations
