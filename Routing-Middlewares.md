@@ -1,6 +1,7 @@
 # Interceptors
 
 Tree Gateway provides some pre defined interceptors:
+
 | Interceptor | Description |
 |------------ | ------------|
 |[responseBodyTransformer](#responsebodytransformer) | Allow [jsonata](http://jsonata.org/) expressions to transform response body.|
