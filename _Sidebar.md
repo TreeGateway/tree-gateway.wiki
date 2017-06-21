@@ -18,7 +18,6 @@
 #### [APIs Management](./APIs-Management):
   - [API Configuration](API-Configuration)
     - [Routing (Proxy Config)](Proxy)
-      - [Filter](Proxy#filter)
       - [Interceptors](Proxy#interceptors)
       - [Pre Defined Middlewares](Routing-Middlewares)
     - [Authentication](AuthenticationConfig)
@@ -28,6 +27,7 @@
       - [Server (Redis)](CacheConfig#servercacheconfig)
     - [Circuit Breaker](CircuitBreakerConfig)
     - [Cors](ApiCorsConfig)
+    - [Filter](Filter)
 
 #### [Middlewares](./Middlewares):
   - [Cors Handler](./Cors-Handler)
