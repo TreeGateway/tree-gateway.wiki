@@ -28,7 +28,7 @@ Example:
  *  - updateHeaders: inform a list of headers to be included into the response 
  *  - removeHeaders: a list of headers to be suppressed.
  */
-module.exports = function(body, headers, request, callback) {
+module.exports = function(body, headers, request) {
    var data = JSON.parse(body.toString('utf8'));
    var newHeaders = {
       mySpecialHeader: 'header value',
@@ -40,7 +40,7 @@ module.exports = function(body, headers, request, callback) {
 or
 
 ```javascript
-module.exports = function(body, headers, request, callback) {
+module.exports = function(body, headers, request) {
    return new Promise((resolve, reject) => {
       var data = JSON.parse(body.toString('utf8'));
       var newHeaders = {
