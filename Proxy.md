@@ -8,7 +8,6 @@ The Proxy configuration object must be included in the [API config](./API-Config
 | target | [Target](#target) | The target of the proxied API. | true |
 | httpAgent | [HttpAgent](#httpagent) | Configure the [http.Agent](https://nodejs.org/api/http.html#http_class_http_agent) used by proxy requests. | false |
 | supressViaHeader | boolean | Tree Gateway adds a ```Via``` header on response by default. Yhis option can be used to disable it. | false |
-| filter | [Filter](#filter)[] | A List of request filters to be added, in order, to the request pipeline. | false |
 | interceptor | [Interceptors](#interceptors)| Configure request and response interceptors to be added to the request pipeline. | false |
 | preserveHostHdr | boolean | If true, the gateway will copy the host HTTP header to the proxied express server. | false |
 | timeout | string or number | Configure a specific timeout for requests. Timed-out requests will respond with 504 status code and a X-Timeout-Reason header.  You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string| false |
@@ -104,61 +103,6 @@ proxy:
     maxFreeSockets: 10
     maxSockets: 200
     timeout: one minute
-```
-
-## Filter
-
-Configure  [request filters](./Request-Filter) to the request pipeline. If you configure more than one filter, they are all applied following the same order as defined here into this list.
-
-Each Filter Configuration has the following properties:
-
-| Property | Type | Description | Required |
-| -------- | ---- | ----------- | -------- |
-| middleware | [MiddlewareConfig](./MiddlewareConfig) | The Filter configuration. | true |
-| group | string[] | A list of [group](./API-Configuration#group) names that should be filtered by this filter. If not provided, everything will be filtered. | false |
-
-Example:
-```json
-{
-    "proxy": {
-        "target": {
-            "host": "http://httpbin.org"
-        },
-        "filter": [
-            {
-                "middleware": {
-                    "name": "myCustomFilter"
-                },
-                "group": ["Group1"]
-            },
-            {
-                "middleware": {
-                    "name": "mySecondFilter"
-                },
-                "group": ["Group2"]
-            }
-        ],
-        "timeout": 5000
-    }
-}
-```
-
-or 
-
-```yml
-proxy:
-  target:
-    host: http://httpbin.org
-  filter:
-  - middleware:
-      name: myCustomFilter
-    group:
-    - Group1
-  - middleware:
-      name: mySecondFilter
-    group:
-    - Group2
-  timeout: 5000
 ```
 
 ## Interceptors
