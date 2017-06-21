@@ -11,6 +11,8 @@ It support the following properties:
 | statsConfig | [StatsConfig](./StatsConfig) | Configurations for admin stats. | false |
 | apiDocs | [ApiDocs](#apidocs) | If provided, the service will publish all api documentation under the informed path. | false |
 | cors | [CorsConfig](./CorsConfig) | Configure cors support for Admin API requests. | false |
+| filter | [MiddlewareConfig](./MiddlewareConfig)[] | An array of installed [Filter](./Request-Filter) middlewares. | false |
+
 
 ## UsersConfig
 
@@ -72,7 +74,13 @@ Example:
                     "value": "*"
                 }]
             }
-        }
+        }, 
+        "filter": [{
+            "name": "ipFilter",
+            "options": {
+                "whitelist": ["127.0.0.1", "::1" ]
+            }
+        }]
     }
 }
 ```
@@ -105,4 +113,10 @@ admin:
     origin:
       allow:
       - value: "*"
+  filter:
+    - name: ipFilter 
+      options: 
+        whitelist: 
+          - "127.0.0.1"
+          - "::1"      
 ```
