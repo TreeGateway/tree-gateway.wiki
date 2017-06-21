@@ -13,7 +13,7 @@ It support the following properties:
 | admin | [AdminConfig](./AdminConfig) | If provided, Configure the admin service for the gateway. | false |
 | cors | [CorsConfig](./CorsConfig) | Configure default [cors](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS) support for API requests.  It can be configured also in the API configuration. | false |
 | timeout | string or number | Configure a timeout for the gateway http.Server. You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string. Defaults to 'one minute'.| false |
-| filter | [MiddlewareConfig](./MiddlewareConfig)[] | An array of installed [Filter](./Request-Filter) middlewares. | false |
+| filter | [MiddlewareConfig](./MiddlewareConfig)[] | An array of installed [Filter](./Request-Filter) middlewares to be executed, in order, by the request pipeline. | false |
 
 Example:
 ```json
