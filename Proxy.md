@@ -114,6 +114,10 @@ proxy:
   timeout: five seconds
 ```
 
+### Advanced Routing
+
+Tree Gateway provide some [middlewares](./Routing-Middlewares) to perform common tasks like request or response body transformations, traffic spliting or ip filtering.
+
 ## HttpAgent
 
 Configure the [http.Agent](https://nodejs.org/api/http.html#http_class_http_agent) used by proxy requests. 
@@ -246,6 +250,3 @@ proxy:
       - Group1
   timeout: 5000
   ```
-### Pre Defined Interceptors
-
-Tree Gateway provide some [interceptors](./Routing-Middlewares) to performa common tasks like request or response body transformations
