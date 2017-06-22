@@ -19,6 +19,7 @@
 #### [APIs Management](./APIs-Management):
   - [API Configuration](API-Configuration)
     - [Routing (Proxy Config)](Proxy)
+      - [Routers](Proxy-Router)
       - [Interceptors](Proxy#interceptors)
       - [Pre Defined Middlewares](Routing-Middlewares)
     - [Authentication](AuthenticationConfig)
@@ -41,3 +42,5 @@
   - [Throttling Handler](./Throttling-Handler)
   - [Throttling Skip](./Throttling-Skip)
   - [Circuit Breaker Handler](./Circuit-Breaker-Handler)
+  - [Proxy Routers](Proxy-Router)
+
