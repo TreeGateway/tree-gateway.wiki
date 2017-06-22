@@ -25,9 +25,13 @@ It supports the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
-| host | string | The proxy target host. | true |
+| host | string | The proxy target host. | false |
+| router | [ProxyRouter](#proxyrouter) | A Router middleware to decide how to route the requests. | false |
 | allow | string[] | A list of [group](./API-Configuration#group) names that is allowed to access the target API. | false |
 | deny | string[] | A list of [group](./API-Configuration#group) names that is not allowed to access the target API. | false |
+
+
+Note that you must define one of ```host``` or ```route``` properties.
 
 Example:
 ```json
@@ -55,6 +59,18 @@ proxy:
     - Group2
   timeout: five seconds
 ```
+
+### ProxyRouter
+
+Defines dynamic routing for the proxy through a [ProxyRouter](./ProxyRouter) middleware.
+
+Can have the following properties:
+
+| Property | Type | Description | Required |
+| -------- | ---- | ----------- | -------- |
+| ssl | boolean | Inform if the targets returned by the middleware should be invoked using ssl (https). | fasle |
+| middleware | [MiddlewareConfig](./MiddlewareConfig) | The [ProxyRouter](./ProxyRouter) middleware configuration. | true |
+
 
 ## HttpAgent
 
