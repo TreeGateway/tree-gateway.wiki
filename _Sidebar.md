@@ -19,7 +19,7 @@
 #### [APIs Management](./APIs-Management):
   - [API Configuration](API-Configuration)
     - [Routing (Proxy Config)](Proxy)
-      - [Routers](Proxy-Router)
+      - [Routers](Proxy#proxyrouter)
       - [Interceptors](Proxy#interceptors)
       - [Pre Defined Middlewares](Routing-Middlewares)
     - [Authentication](AuthenticationConfig)
