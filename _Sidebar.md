@@ -21,7 +21,7 @@
     - [Routing (Proxy Config)](Proxy)
       - [Routers](Proxy#proxyrouter)
       - [Interceptors](Proxy#interceptors)
-      - [Pre Defined Middlewares](Routing-Middlewares)
+      - [Advanced Routing](Routing-Middlewares)
     - [Authentication](AuthenticationConfig)
     - [Throttling (Rate Limits)](ThrottlingConfig)
     - [Cache](CacheConfig)
