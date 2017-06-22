@@ -62,14 +62,14 @@ proxy:
 
 ### ProxyRouter
 
-Defines dynamic routing for the proxy through a [ProxyRouter](./ProxyRouter) middleware.
+Defines dynamic routing for the proxy through a [ProxyRouter](./Proxy-Router) middleware.
 
 Can have the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
 | ssl | boolean | Inform if the targets returned by the middleware should be invoked using ssl (https). | fasle |
-| middleware | [MiddlewareConfig](./MiddlewareConfig) | The [ProxyRouter](./ProxyRouter) middleware configuration. | true |
+| middleware | [MiddlewareConfig](./MiddlewareConfig) | The [ProxyRouter](./Proxy-Router) middleware configuration. | true |
 
 Example:
 ```json
