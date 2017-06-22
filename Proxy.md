@@ -71,6 +71,48 @@ Can have the following properties:
 | ssl | boolean | Inform if the targets returned by the middleware should be invoked using ssl (https). | fasle |
 | middleware | [MiddlewareConfig](./MiddlewareConfig) | The [ProxyRouter](./ProxyRouter) middleware configuration. | true |
 
+Example:
+```json
+{
+    "proxy": {
+        "target": {
+            "router": {
+                "middleware": {
+                    "name": "trafficSplit",
+                    "options": {
+                        "destinations": [{
+                            "target": "http://httpbin.org", 
+                            "weight": 75
+                        },
+                        {
+                            "target": "http://httpbin.org/anything", 
+                            "weight": 25
+                        }]
+                    }
+                }
+            }
+        },
+        "timeout": "five seconds"
+    }    
+}
+```
+
+or 
+
+```yml
+proxy:
+  target:
+    router:
+      middleware:
+        name: trafficSplit
+        options:
+          destinations: 
+            - target: http://httpbin.org
+              weight: 75
+            - target: http://httpbin.org/anything
+              weight: 25
+  timeout: five seconds
+```
 
 ## HttpAgent
 
