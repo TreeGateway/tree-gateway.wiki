@@ -154,7 +154,7 @@ proxy:
 
 You must ensure that a [service discovery provider](./ServiceDiscoveryConfig) is configured for the serviceDiscovery name ```consul``` on [GatewayConfig](./GatewayConfig).
 
-You can use also, both a proxy router and a serviceDiscovery middlewares. In this situation, the destination resolved by the proxy router is passed as input to the serviceDiscovery middleware. For example:
+You can use, also, both a proxy router and a serviceDiscovery middlewares. In this situation, the destination resolved by the proxy router is passed as input to the serviceDiscovery middleware. For example:
 
 
 ```json
