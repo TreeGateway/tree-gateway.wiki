@@ -3,7 +3,7 @@ This router middleware needs to receive an options object containing the possibl
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
 | destinations | [RouterDestination](#routerdestination)[] | A list with possible destinations for the API request. | true |
-| param | string | The request header name used by this router to take its decision. | true |
+| name | string | The request header name used by this router to take its decision. | true |
 | defaultTarget | string | The default destination (when the expected header is not present). | true |
 
 
@@ -30,7 +30,7 @@ proxy:
       middleware:
         name: header
         options:
-          param: apiVersion
+          name: apiVersion
           defaultTarget: http://httpbin.org
           destinations: 
             - target: http://httpbin.org
