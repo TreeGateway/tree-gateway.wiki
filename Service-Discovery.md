@@ -1,6 +1,6 @@
 A ServiceDiscovery is a function that receives the desired service name and must return a string value (or a ```Promise<string>```) to inform the target destination for this proxy.
      
-The serviceDiscovery middleware is initialized receiving a ```config``` parameter that will receive any options declared in your middleware configuration plus two configurations merged from serviceDiscovery provider middleware initialization:
+The serviceDiscovery middleware is initialized receiving a ```config``` parameter that will receive any options declared in your middleware configuration plus two configurations:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
