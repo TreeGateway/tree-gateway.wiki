@@ -213,7 +213,7 @@ This last example will route the requests sending 97% of the requests to the ser
 
 ### Advanced Routing
 
-Tree Gateway provide some [middlewares](./Routing-Middlewares) to perform common tasks like request or response body transformations, traffic spliting, ip filtering ans service discovery.
+Tree Gateway provide some [middlewares](./Routing-Middlewares) to perform common tasks like request or response body transformations, traffic spliting, ip filtering and service discovery.
 
 ## HttpAgent
 
