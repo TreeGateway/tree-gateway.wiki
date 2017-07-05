@@ -43,4 +43,4 @@ filter:
 
 ### Pre Defined Filters
 
-Tree Gateway provide some [filters](./Routing-Middlewares) to performa common tasks like ip filtering.
+Tree Gateway provide some [filters](./Routing-Middlewares) to perform common tasks like ip filtering.
