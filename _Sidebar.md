@@ -23,7 +23,7 @@
       - [Routers](Proxy#proxyrouter)
       - [Interceptors](Proxy#interceptors)
       - [Advanced Routing](Routing-Middlewares)
-        - [Service Discovery](Proxy#servicediscovery)
+        - [Service Discovery](Proxy#service-discovery)
     - [Authentication](AuthenticationConfig)
     - [Throttling (Rate Limits)](ThrottlingConfig)
     - [Cache](CacheConfig)
