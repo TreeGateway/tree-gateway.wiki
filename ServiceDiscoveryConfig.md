@@ -1,4 +1,4 @@
-Configure  [service discovery providers](./Service-Discovery-Provider) to the gateway. This providers can bs used by API's serviceDiscovery routers.
+Configure  [service discovery providers](./Service-Discovery-Provider) to the gateway. This providers can be used by API's serviceDiscovery routers.
 
 The Configuration has the following properties:
 

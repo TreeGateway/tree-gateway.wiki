@@ -35,7 +35,7 @@ You must ensure that you have a serviceDiscovery provider configured for consul.
 
 This consul provider will be used by all API's configurations that use ```consul``` as serviceDiscovery middleware.
 
-To configure a consul provider, you must user the ```consul``` middleware for [serviceDiscovery](./GatewayConfig#servicediscovery) Provider, on [GatewayConfig](./GatewayConfig) object:
+To configure a consul provider, you must use the ```consul``` middleware for serviceDiscovery Provider, on [GatewayConfig](./GatewayConfig) object:
 
 ```yml
 ---
