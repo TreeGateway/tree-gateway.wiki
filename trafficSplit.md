@@ -14,8 +14,6 @@ Configure a single destination for traffic split. Can contain the following prop
 | weight | number | A weight to distribute the load to this target. | true |
 
 
-This interceptor requires that you set ```parseReqBody: true``` in your proxy configuration.
-
 Example:
 
 ```yml
