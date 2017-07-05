@@ -117,7 +117,10 @@ proxy:
   timeout: five seconds
 ```
 
-Service Discovery Example:
+#### Service Discovery:
+
+Example:
+
 ```json
 {
     "proxy": {
