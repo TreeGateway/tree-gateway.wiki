@@ -25,36 +25,42 @@ If none of these are provided, the port 6379 will be used as default.
 Example:
 ```json
  "database": {
-    "standalone": {
-        "host": "localhost",
-        "port": 6379
+    "redis": {
+        "standalone": {
+            "host": "localhost",
+            "port": 6379
+        }
     }
 }
 ```
 or
 ```yml
 database:
+  redis:
     standalone:
-        host: "localhost"
-        port: 6379
+      host: "localhost"
+      port: 6379
 ```
 
 You can write the values for these properties between ```{``` and ```}```, to inform to the gateway that an environment variable should be used:
 
 ```json
  "database": {
-    "standalone": {
-        "host": "{redis_hostname}",
-        "port": "{redis_port}"
+    "redis": {
+        "standalone": {
+            "host": "{redis_hostname}",
+            "port": "{redis_port}"
+        }
     }
 }
 ```
 or
 ```yml
 database:
+  redis:
     standalone:
-        host: "{redis_hostname}"
-        port: "{redis_port}"
+      host: "{redis_hostname}"
+      port: "{redis_port}"
 ```
 
 In this example above, the gateway will use an environment variable called ```redis_hostname``` to find out the name of the redis host and ```redis_port``` as the redis connection port.
@@ -74,14 +80,16 @@ Example:
 ```json
 {
     "database": {
-        "sentinel": {
-            "name": "redis1",
-            "nodes": [
-              {
-                "host": "localhost",
-                "port": 6379
-              }
-            ]
+        "redis": {
+            "sentinel": {
+                "name": "redis1",
+                "nodes": [
+                {
+                    "host": "localhost",
+                    "port": 6379
+                }
+                ]
+            }
         }
     }
 }
@@ -90,11 +98,12 @@ Example:
 or
 ```yml
 database:
-  sentinel:
-    name: redis1
-    nodes:
-    - host: localhost
-      port: 6379
+  redis: 
+    sentinel:
+      name: redis1
+      nodes:
+      - host: localhost
+        port: 6379
 ```
 
 ## Redis Cluster
@@ -104,16 +113,18 @@ Example:
 ```json
 {
     "database": {
-        "cluster": [
-            {
-                "host": "host1",
-                "port": 6379
-            },
-            {
-                "host": "host2",
-                "port": 6379
-            }
-        ]
+        "redis": {
+            "cluster": [
+                {
+                    "host": "host1",
+                    "port": 6379
+                },
+                {
+                    "host": "host2",
+                    "port": 6379
+                }
+            ]
+        }
     }
 }
 ```
@@ -122,11 +133,12 @@ or
 
 ```yml
 database:
-  cluster:
-  - host: host1
-    port: 6379
-  - host: host2
-    port: 6379
+  redis: 
+    cluster:
+    - host: host1
+      port: 6379
+    - host: host2
+      port: 6379
 ```
 
 ## RedisOptionsConfig
@@ -146,12 +158,14 @@ Example:
 {
     "rootPath": ".",
     "database": {
-        "standalone": {
-            "host": "{REDIS_PORT_6379_TCP_ADDR}",
-            "port": "{REDIS_PORT_6379_TCP_PORT}"
-        }, 
-        "options": {
-            "db": 1
+        "redis": {
+            "standalone": {
+                "host": "{REDIS_PORT_6379_TCP_ADDR}",
+                "port": "{REDIS_PORT_6379_TCP_PORT}"
+            }, 
+            "options": {
+                "db": 1
+            }
         }
     }
 }
@@ -162,9 +176,10 @@ or
 ```yml
 rootPath: "."
 database:
-  standalone:
-    host: "{REDIS_PORT_6379_TCP_ADDR}"
-    port: "{REDIS_PORT_6379_TCP_PORT}"
-  options:
-    db: 1
+  redis: 
+    standalone:
+      host: "{REDIS_PORT_6379_TCP_ADDR}"
+      port: "{REDIS_PORT_6379_TCP_PORT}"
+    options:
+      db: 1
 ```
