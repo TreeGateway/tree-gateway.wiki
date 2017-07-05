@@ -6,7 +6,7 @@ This serviceDiscovery middleware needs to receive an options object containing t
 | ssl | boolean | True if the connection to service should use SSL (https). | false |
 | dc | string | Consul datacenter (defaults to local for agent). | false |
 | tag | string | filter by tag. | false |
-| loadBalancer | 'random' | 'round-robin' | The Load Balancer strategy used to choose one between the available service nodes. Defaults to random. | false |
+| loadBalancer | 'random' or 'round-robin' | The Load Balancer strategy used to choose one between the available service nodes. Defaults to random. | false |
 
 
 Example:
