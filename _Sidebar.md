@@ -45,4 +45,6 @@
   - [Throttling Skip](./Throttling-Skip)
   - [Circuit Breaker Handler](./Circuit-Breaker-Handler)
   - [Proxy Routers](Proxy-Router)
+  - [Service Discovery](Service-Discovery)
+  - [Service Discovery Provider](Service-Discovery-Provider)
 
