@@ -40,6 +40,6 @@ proxy:
   timeout: 5000
 ```        
 
-This configuration will make requests to ```http://<gatewayaddress>/queryTest?apiVersion=1``` be routed to ```http://httpbin.org``` and quequests to ```http://<gatewayaddress>/queryTest?apiVersion=2``` be routed to ```http://httpbin.org/anything```.
+This configuration will make requests to ```http://<gatewayaddress>/queryTest?apiVersion=1``` be routed to ```http://httpbin.org``` and requests to ```http://<gatewayaddress>/queryTest?apiVersion=2``` be routed to ```http://httpbin.org/anything```.
 
-If no parameter is provided, the request will be routed to ```http://httpbin.org```
+If no parameter is provided, the request will be routed to ```http://httpbin.org```.
