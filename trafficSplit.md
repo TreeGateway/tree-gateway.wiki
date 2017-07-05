@@ -1,4 +1,4 @@
-This router middleware needs to receive an options object containing the possible targets for the APIs. This object contains the following properties.
+This router middleware needs to receive an options object containing the possible targets for the routed API. This object contains the following properties.
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
