@@ -62,16 +62,19 @@ proxy:
 
 ### ProxyRouter
 
-Defines dynamic routing for the proxy through a [ProxyRouter](./Proxy-Router) middleware.
+Defines dynamic routing for the proxy through a [ProxyRouter](./Proxy-Router) and [ServiceDiscovery](./Service-Discovery) middlewares.
 
 Can have the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
 | ssl | boolean | Inform if the targets returned by the middleware should be invoked using ssl (https). | fasle |
-| middleware | [MiddlewareConfig](./MiddlewareConfig) | The [ProxyRouter](./Proxy-Router) middleware configuration. | true |
+| middleware | [MiddlewareConfig](./MiddlewareConfig) | The [ProxyRouter](./Proxy-Router) middleware configuration. | false |
+| serviceDiscovery | [MiddlewareConfig](./MiddlewareConfig) | The [ServiceDiscovery](./Service-Discovery) middleware configuration. | false |
 
-Example:
+Note that you must define at least one of ```middleware``` and ```serviceDiscovery``` middleware for the proxy router.
+
+Middleware Example:
 ```json
 {
     "proxy": {
@@ -114,9 +117,103 @@ proxy:
   timeout: five seconds
 ```
 
+Service Discovery Example:
+```json
+{
+    "proxy": {
+        "target": {
+            "router": {
+                "serviceDiscovery": {
+                    "name": "consul",
+                    "options": {
+                        "serviceName": "testService"
+                    }
+                }
+            }
+        },
+        "timeout": "five seconds"
+    }    
+}
+```
+
+or 
+
+```yml
+proxy:
+  target:
+    router:
+      serviceDiscovery:
+        name: consul
+        options:
+          serviceName: testService
+  timeout: five seconds
+```
+
+You can use also, both a proxy router and a serviceDiscovery middlewares. In this situation, the destination resolved by the proxy router is passed as input to the serviceDiscovery middleware. For example:
+
+
+```json
+{
+    "proxy": {
+        "target": {
+            "router": {
+                "middleware": {
+                    "name": "trafficSplit",
+                    "options": {
+                        "destinations": [
+                            {
+                                "target": "testService_v1",
+                                "weight": 97
+                            },
+                            {
+                                "target": "testService_v2",
+                                "weight": 3
+                            }
+                        ]
+                    }
+                },
+                "serviceDiscovery": {
+                    "name": "consul",
+                    "options": {
+                        "serviceName": "testService",
+                        "loadBalancer": "round-robin"
+                    }
+                }
+            }
+        },
+        "timeout": "five seconds"
+    }
+}
+```
+
+or 
+
+```yml
+proxy:
+  target:
+    router:
+      middleware:
+        name: trafficSplit
+        options:
+          destinations: 
+            - target: testService_v1
+              weight: 97
+            - target: testService_v2
+              weight: 3
+      serviceDiscovery:
+        name: consul
+        options:
+          serviceName: testService
+          loadBalancer: round-robin
+  timeout: five seconds
+```
+
+This last example will route the requests sending 97% of the requests to the service ```testService_v1``` and only 3% for the ```testService_v2```. Then the service discovery middleware will find available nodes for the requested service and use a round-robin load balancer to choose one between these nodes.
+
+
 ### Advanced Routing
 
-Tree Gateway provide some [middlewares](./Routing-Middlewares) to perform common tasks like request or response body transformations, traffic spliting or ip filtering.
+Tree Gateway provide some [middlewares](./Routing-Middlewares) to perform common tasks like request or response body transformations, traffic spliting, ip filtering ans service discovery.
 
 ## HttpAgent
 
