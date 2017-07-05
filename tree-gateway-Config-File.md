@@ -2,12 +2,12 @@ This is the Server config descriptor. It support the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
-| database | [DatabseConfig](#databseconfig) | Configurations for gateway databases. | true |
+| database | [DatabaseConfig](#databaseconfig) | Configurations for gateway databases. | true |
 | gateway | [GatewayConfig](./gatewayconfig) | The default gateway configuration. | false |
 | middlewarePath | string | Folder where the gateway will install its middleware functions. | false |
 | rootPath | string | The root folder where the gateway will use as its work dir. | false |
 
-### DatabseConfig
+### DatabaseConfig
 
 Configure gateway database. 
 
