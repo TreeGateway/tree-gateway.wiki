@@ -2,7 +2,8 @@ A Request Interceptor is a function that receives two an object representing the
 
 The interceptor must return an object containing the properties that needs to be overwriten in the proxy request. 
 
-The proxy request object contains the following properties
+The proxy request object contains the following properties:
+
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
 | body | any | If proxy.parseReqBody is true, contains the parsed request body. | false |
