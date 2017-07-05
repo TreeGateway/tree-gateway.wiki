@@ -17,7 +17,7 @@ Configure a single destination for traffic split. Can contain the following prop
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
 | key | string | The configuration key to be used in database config table. Defaults to ```ipFilter:whitelist``` or ```ipFilter:blacklist``` | false |
-| checkInterval | string | number | The interval between database checks for changes in the configurations. You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string. Defaults to ```'30 seconds'```. | false |
+| checkInterval | string or number | The interval between database checks for changes in the configurations. You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string. Defaults to ```'30 seconds'```. | false |
 
 
 Example:
