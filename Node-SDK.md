@@ -4,9 +4,9 @@ Example:
 ```typescript
 const fs = require('fs-extra')
 const SDK = require('tree-gateway/admin/config/sdk')
-const swaggerUrl = "http://localhost:8001/api-docs/json";
+const config = require("./tree-gateway.json");
  
-SDK.initialize(swaggerUrl, 'username', 'password'))
+SDK.initialize(config.gateway)
   .then(sdk => {
         const pathApi = './test/data/apis/';
         
@@ -30,7 +30,7 @@ SDK.initialize(swaggerUrl, 'username', 'password'))
   });
 ```
 
-This SDK is initialized receiving an URL to the swagger file of the tree-gateway API, the admin user and its password.
-The SDK, internaly, will call the gateway [Admin Rest API](./Admin-Rest-API) from the instance pointed by the received swagger file to perform all tasks.
+This SDK is initialized receiving the tree-gateway config object.
+The SDK, internaly, will call the gateway [Admin Rest API](./Admin-Rest-API) in the host configured by the ```admin.apiDocs.host``` configuration property, or ```localhost``` by default.
 
 The Node SDK also include typescript definitions (*.d.ts files) for Typescript users.
