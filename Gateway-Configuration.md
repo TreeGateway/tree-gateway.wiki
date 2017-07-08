@@ -1,6 +1,6 @@
 When tree-gateway starts, it uses the [tree-gateway Config File](./tree-gateway-Config-File) to load the initial configuration needed. 
 
-When start the gateway, you can inform the location of this config file
+When start the gateway, you can inform the location of this config file:
 
 ```sh
 $ treeGateway -c ./tree-gateway.yaml
