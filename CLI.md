@@ -22,7 +22,7 @@ The program allow you to configure:
   - apis;
   - users for the REST Apis
 
-Once you have an instance running you can configure it. For instance, using the cli you can type:
+Once you have an instance running you can configure it. For instance, using the cli:
 ```sh
 $ treeGatewayConfig gateway --update ./myGateway.config.json
 ```
