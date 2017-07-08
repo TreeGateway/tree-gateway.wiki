@@ -13,19 +13,18 @@ To see the program help:
 $ treeGatewayConfig -h
 ```
 
-Note that for all commands available, you always need to provide:
-  - -u (or --username): your admin username
-  - -p (or --password): your admin user's password
-  - -s (or --swagger): The address of the swagger file on the target tree-gateway instance serving the admin service.
+Note that for all commands available, you can provide:
+  - -c (or --config): the gateway [config](./tree-gateway-Config-File) file.
 
 The program allow you to configure:
   - the gateway;
   - middlewares;
-  - apis
+  - apis;
+  - users for the REST Apis
 
 Ex: Configuring gateway object via cli:
 ```sh
-$ treeGatewayConfig gateway -u <userName> -p <password> -s http://localhost:8001/api-docs/json --update ./myGateway.config.json
+$ treeGatewayConfig gateway --update ./myGateway.config.json
 ```
 
 If you need help for a specific command, just type:
