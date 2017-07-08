@@ -12,7 +12,6 @@
       - [CorsConfig](CorsConfig)
       - [Filter](Filter)
       - [ServiceDiscovery](ServiceDiscoveryConfig)
-  - [userAdmin](userAdmin)
   - [Admin REST API](Admin-Rest-API)
   - [Node SDK](./Node-SDK)
   - [CLI](./cli)
