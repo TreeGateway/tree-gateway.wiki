@@ -1,7 +1,7 @@
 To create a new API, you can: 
   - Call a ```POST http:localhost:8001/apis``` to the Rest API
   - Call sdk.apis.addApi, when using Node SDK, or
-  - Call CLI command ```$ treeGatewayConfig -u <userName> -p <password> -s <swaggerURI> apis --add ./myApi.json```
+  - Call CLI command ```$ treeGatewayConfig -c ./tree-gateway.yaml apis --add ./myApi.json```
 
 No matters which method you are using to configure the API, you will need to provide an API configuration object that has the following properties:
 
