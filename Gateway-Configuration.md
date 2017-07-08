@@ -6,7 +6,7 @@ When start the gateway, you can inform the location of this config file:
 $ treeGateway -c ./tree-gateway.yaml
 ```
 
-If you do not inform any file, the gateway will try to find one with the name ```tree-gateway.json``` or ```tree-gateway.yaml``` located in the directory where you start the gateway. If no config file exists, the gateway will start with its default configurations and will save a file ```./tree-gateway.yaml``` that will contains all default configurations.
+If you do not inform any file, the gateway will try to find one with the name ```tree-gateway.json``` or ```tree-gateway.yaml``` located in the directory where you start the gateway. If no config file exists, the gateway will start with its default configurations and will save a file ```./tree-gateway.yaml``` that will contains these configurations.
 
 The most important information in this configuration file is the Database location. After this first step, the gateway can ask the database for all the other configurations, such as:
 
