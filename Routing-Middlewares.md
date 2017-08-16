@@ -4,6 +4,7 @@ Tree Gateway provides some pre defined middlewares to support advanced proxy fea
 
 | Router | Description |
 |------------ | ------------|
+|[loadBalancer](./loadBalancer) | Support load balancing for the possible targets.|
 |[trafficSplit](./trafficSplit) | Support traffic splitting using weights for the possible targets.|
 |[query](./query) | Support route the destination, based on a query parameter in the request.|
 |[header](./header) | Support route the destination, based on a header in the request.|

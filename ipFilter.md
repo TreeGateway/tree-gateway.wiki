@@ -12,7 +12,7 @@ You must inform one between ```blacklist``` and ```whiltelist``` paramenter (eve
 
 ### DatabaseConfig
 
-Configure a single destination for traffic split. Can contain the following properties:
+Configure a database to be used to store configuration for the filter. Is the configuration changes on the database, the filter will be updated. Support the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
