@@ -54,3 +54,27 @@ proxy:
 ```        
 
 This configuration will route requests to ```http://httpbin.org``` and to ```http://httpbin.org/anything```. The first target will receive a bigger load (3 times greater than the second one). It will use a database to be able to change the configuration dynamically and a health check will be performed to avoid traffic redirection to unavailable servers.
+
+Round-robin example:
+
+```yml
+---
+name: TestLoadBalancerAPI
+version: 1.0.0
+path: "/loadBalancer"
+proxy:
+  target:
+    router:
+      middleware:
+        name: loadBalancer
+        options:
+          destinations: 
+            - target: http://httpbin.org
+              healthCheck: http://httpbin.org/get
+            - target: http://httpbin.org/anything
+              healthCheck: http://httpbin.org/anything/get
+          database:
+            checkInterval: 5 minutes
+          strategy: round-robin
+  timeout: 5000
+```        
