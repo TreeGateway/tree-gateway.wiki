@@ -1,9 +1,10 @@
 The treeGatewayConfig command line tool uses the [Node.js SDK](./Node-SDK) to allow gateway management through command line scripts.
 
-Ensure that you have already installed the gateway:
+Ensure that you have already installed the gateway and have an instance running:
 
 ```sh
 $ npm install -g tree-gateway
+$ treeGateway
 ```
 Then, just call the treeGatewayConfig tool directly into your terminal.
 
@@ -13,7 +14,7 @@ To see the program help:
 $ treeGatewayConfig -h
 ```
 
-Note that for all commands available, you can provide:
+Note that you can provide for all commands available the following option:
   - -c (or --config): the gateway [config](./tree-gateway-Config-File) file.
 
 The program allow you to configure:
@@ -22,7 +23,7 @@ The program allow you to configure:
   - apis;
   - users for the REST Apis
 
-Ex: Configuring gateway object via cli:
+Once you have an instance running you can configure it. For instance, using the cli:
 ```sh
 $ treeGatewayConfig gateway --update ./myGateway.config.json
 ```

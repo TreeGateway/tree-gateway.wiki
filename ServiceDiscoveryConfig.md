@@ -33,10 +33,10 @@ serviceDiscovery:
     provider:
         - name: consul
             options:
-            host: localhost
-            port: 8500
-            defaults: 
-                wait: 3 minutes
+                host: localhost
+                port: 8500
+                defaults: 
+                    wait: 3 minutes
 ```
 
 ### Pre Defined Providers
