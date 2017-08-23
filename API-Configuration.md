@@ -37,6 +37,19 @@ Example:
 }
 ```
 
+or, 
+
+```yaml
+---
+name: TestAPI
+version: 1.0.0
+path: test/
+proxy:
+  target:
+    host: http://httpbin.org
+  timeout: 5000
+```
+
 That configuration will map any request to the base path ```/test``` to be proxied to ```http://httpbin.org```.
 
 For example, the given URLs:
@@ -113,6 +126,42 @@ Example:
         "timeout": 5000
     }
 }
+```
+
+or
+
+```yaml
+---
+name: TestAPI
+version: 1.0.0
+path: test/
+group:
+- id: Group1
+  description: Endpoints Group One
+  member:
+  - path:
+    - get
+    method:
+    - GET
+  - path:
+    - post
+    method:
+    - GET
+- id: Group2
+  description: Endpoints Group Two
+  member:
+  - path:
+    - user-agent
+  - method:
+    - POST
+proxy:
+  target:
+    host: http://httpbin.org
+    allow:
+    - Group1
+    deny:
+    - Group2
+  timeout: 5000
 ```
 
 This example show how to use groups to define rules for the proxy engine allowing or denying requests that should target the configured API.
