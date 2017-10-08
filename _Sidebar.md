@@ -10,7 +10,7 @@
       - [StatsConfig](StatsConfig)
       - [AdminConfig](AdminConfig)
       - [CorsConfig](CorsConfig)
-      - [Filter](Filter)
+      - [Filter](gatewayconfig)
       - [ServiceDiscovery](ServiceDiscoveryConfig)
   - [Admin REST API](Admin-Rest-API)
   - [Node SDK](./Node-SDK)
