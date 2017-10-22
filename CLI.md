@@ -13,7 +13,7 @@ $ treeGatewayConfig users add -l sampleuserlogin -p sampleuserpassword -n sample
 ```
 In the previous case, we created the user named "sampleusername" with two roles: "admin" and "config".
 
-You also can configure the gateway functionalities using the CLI tool. To see all the available options check the program help:
+You also can configure other the gateway functionalities using the CLI tool. To see all the available options check the program help:
 
 ```sh
 $ treeGatewayConfig -h
