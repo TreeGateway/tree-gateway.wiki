@@ -6,9 +6,14 @@ Ensure that you have already installed the gateway and have an instance running:
 $ npm install -g tree-gateway
 $ treeGateway
 ```
-Then, just call the treeGatewayConfig tool directly into your terminal.
+In order to start using TreeGateway, you must create the first user. Whe can do this by using the CLI tool. Here's a sample:
 
-To see the program help:
+```sh
+$ treeGatewayConfig users add -l sampleuserlogin -p sampleuserpassword -n sampleusername -r admin config
+```
+In the previous case, we created the user named "sampleusername" with two roles: admin and config.
+
+You can configure all the gateway functionalities using the CLI tool. To see all the available options check the program help:
 
 ```sh
 $ treeGatewayConfig -h
@@ -22,12 +27,6 @@ The program allow you to configure:
   - middlewares;
   - apis;
   - users for the REST Apis
-
-Once you have an instance running you can configure it. For instance, using the cli:
-```sh
-$ treeGatewayConfig gateway --update ./myGateway.config.json
-```
-
 If you need help for a specific command, just type:
 
 ```sh
@@ -40,5 +39,12 @@ $ treeGatewayConfig apis -h
 ```
 
 This will show the list with descriptions of all operations supported by ```apis``` command.
+
+Another helpfull command is to reload the Gateway properties. You can do this by the following command:
+
+```sh
+$ treeGatewayConfig gateway --update ./myGateway.config.json
+```
+
 
 
