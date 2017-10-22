@@ -31,29 +31,23 @@ All of those properties are optional, but one (and only one) of them must be pre
 Some examples:
 ```json
 {
-    "cors" : [{
+    "cors" : {
         "origin": {
             "enableAll": true
         }
-    }]
+    }
 }
 ```
 and 
 ```json
 {
-    "cors" : [{
+    "cors" : {
         "origin": {
             "allow": { "value": "http://example1.com"}
         },
         "methods": ["GET", "PUT", "POST"],
         "allowedHeaders": ["Content-Type", "Authorization"]
-    },
-    {
-        "origin": {
-            "allow": { "value": "http://example2.com"}
-        },
-        "methods": ["PUT", "POST"]
-    }]
+    }
 }
 ```
 
@@ -61,7 +55,7 @@ or
 
 ```yml
 cors:
-- origin:
+  origin:
     enableAll: true
 ```
 
@@ -69,7 +63,7 @@ and
 
 ```yml
 cors:
-- origin:
+  origin:
     allow:
       value: http://example1.com
   methods:
@@ -79,12 +73,6 @@ cors:
   allowedHeaders:
   - Content-Type
   - Authorization
-- origin:
-    allow:
-      value: http://example2.com
-  methods:
-  - PUT
-  - POST
 ```
 
 
@@ -104,11 +92,11 @@ All of those properties are optional, but one (and only one) of them must be pre
 Example:
 ```json
 {
-    "cors" : [{
+    "cors" : {
         "origin": {
             "allow": { "regexp": "/example\\.com$/"}
         }
-    }]
+    }
 }
 ```
 
@@ -116,7 +104,7 @@ or
 
 ```yml
 cors:
-- origin:
+  origin:
     allow:
       regexp: "/example\\.com$/"
 ```
