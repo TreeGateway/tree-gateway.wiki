@@ -52,7 +52,6 @@ It support the following properties:
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
 | cacheTime | string or number | The time to keep the cached resources. You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string. | true |
-| binary | boolean | Should be true if the cache content is file or a binary content. | false |
 | preserveHeaders | string[] | A list of response received headers that also need to be saved by cache system, to reproduce them to clients. | false |
 | disableStats | boolean | If true, disable the statistical data recording for cache events. | false |
 | statsConfig | [StatsConfig](./StatsConfig) | Configurations for the cache stats. | false |
