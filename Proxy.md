@@ -14,7 +14,7 @@ The Proxy configuration object must be included in the [API config](./API-Config
 | disableStats | boolean | If true, disable the statistical data recording for request accesses. | false |
 | statsConfig | [StatsConfig](./StatsConfig) | Configurations for this API stats. | false |
 | limit | string | This sets the body size limit (default: 1mb). If the body size is larger than the specified (or default) limit, a 413 Request Entity Too Large error will be returned. See [bytes.js](https://www.npmjs.com/package/bytes) for a list of supported formats. This option is ignored if parseReqBody is false. | false |
-| parseReqBody | ```string``` or ```Array<string>``` or ```boolean``` | Allows you to control when to parse the request body. Just enable it if you need to access the ```request.body``` inside a proxy middleware, like a ```filter``` or ```interceptor```. If disabled, the request is streamed to the target API, increasing performance. You can inform the expected types of body you are expecting. [json, urlencoded, raw]. Defaults to false. | false |
+| parseReqBody | ```string``` or ```Array<string>``` or ```boolean``` | Allows you to control when to parse the request body. Just enable it if you need to access the ```request.body``` inside a proxy middleware, like a ```filter``` or ```interceptor```. If disabled, the request is streamed to the target API, increasing performance. You can inform the expected types of body you are expecting: ```["json", "urlencoded", "raw"]```. Defaults to false. | false |
 
 
 ## Target
