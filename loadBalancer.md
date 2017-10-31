@@ -5,6 +5,7 @@ This router middleware needs to receive an options object containing the possibl
 | destinations | [TrafficDestination](#trafficdestination)[] | A list with possible destinations for the API request. | true |
 | database | [DatabaseConfig](#databaseconfig) | Provide a database configuration to the balancer looks for changes in the targets configurations. | false |
 | strategy | ```round-robin``` or ```random``` or ```weight```| The balancer strategy to be used. The dafilt value is ```random```. | false |
+| healthCheckOptions | [HealthCheckOptions](#healthcheckoptions) | Configure the health checkers. | false |
 
 ### TrafficDestination
 
@@ -25,6 +26,16 @@ Configure a database to be used to store configuration for the filter. Is the co
 | -------- | ---- | ----------- | -------- |
 | key | string | The configuration key to be used in database config table. Defaults to ```ipFilter:whitelist``` or ```ipFilter:blacklist``` | false |
 | checkInterval | string or number | The interval between database checks for changes in the configurations. You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string. Defaults to ```'30 seconds'```. | false |
+
+### HealthCheckOptions
+
+Configure how the gateway will perform checks for services health. Support the following properties:
+
+| Property | Type | Description | Required |
+| -------- | ---- | ----------- | -------- |
+| checkInterval | string or number | The interval between healthchecks. You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string. Defaults to ```'30 seconds'```. | false |
+| waitTimeout | string or number | The amount of time to wait for healthcheck requests before fail with a tiemout. You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string. Defaults to ```'2 seconds'```. | false |
+| failCount | number | The number of healthcheck failures before remove the server from the available list. Defaults to 2. | false |
 
 
 Example:
@@ -50,6 +61,10 @@ proxy:
           database:
             checkInterval: 5 minutes
           strategy: weight
+          healthCheckOptions:
+            checkInterval: 5 seconds
+            failCount: 3
+            waitTimeout: 5 seconds
   timeout: 5000
 ```        
 
