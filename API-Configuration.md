@@ -79,7 +79,7 @@ It supports the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
-| path | string[] | A list of request paths that belong to the group. | false |
+| path | string[] | A list of request paths that belong to the group. Support [glob patterns](https://www.npmjs.com/package/minimatch) | false |
 | member | string[] | A list of HTTP methods that belong to the group. | false |
 | protocol | string[] | A list of protocols that belong to the group. | false |
 
