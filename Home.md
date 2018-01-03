@@ -6,7 +6,7 @@ _Here, you will be guided through each functionality of our project._
   - To begin, first let's [Install Tree-Gateway](./Install)
   - After this, we can [configure it](./Gateway-Configuration) in order to ...
   - [Start using your APIs](./API-Configuration)
-  - If you want to access the Dashboard, you must [configure](./agent-config) the agent with your key.
+  - If you want to access the [Dashboard](./TreeGateway-Dashboard), you must configure the agent with your key.
 
 If you have any concerns, issues or suggestions, please talk with us using the following channels: 
 
