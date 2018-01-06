@@ -1,6 +1,6 @@
-The Tree Gateway Dashboard can be accessed [here](http://dashboard.leanty.com). It is an online service that can be used to monitor your gateway machines and routed APIs.
+The Tree Gateway Dashboard can be accessed [here] (http://dashboard.leanty.com). It is an online service that can be used to monitor your gateway machines and routed APIs.
 
-The dashboard uses one local agent that collect data from the gateway database (Redis) and syncrhonize those data with the Dashboard cloud. This agent must be installed on your infrasctructure and must be able to access the gateway Redis database.
+The dashboard uses one local agent to collect data from the gateway database (Redis) and synchronize this data with the Dashboard Cloud. This agent must be installed on your infrasctructure and must be able to access the Redis gateway database.
 
 To install the agent on your infrastructure, just run:
 
