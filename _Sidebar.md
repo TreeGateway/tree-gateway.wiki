@@ -32,6 +32,8 @@
     - [Cors](ApiCorsConfig)
     - [Filter](Filter)
 
+#### [Advanced Routing](Routing-Middlewares)
+
 #### [Middlewares](./Middlewares):
   - [Cors Handler](./Cors-Handler)
   - [Request Filter](./Request-Filter)
