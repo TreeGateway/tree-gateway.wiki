@@ -31,3 +31,5 @@ You can configure a request filter middleware through:
   - Admin Rest API: ```POST /midleware/filters```
   - SDK: ```sdk.middleware.addFilter(name, fileName);```
   - CLI: ```treeGatewayConfig middleware filter -a <name> ./filename.js```
+
+Tree Gateway provide some filter middlewares for common tasks already included in its distribution. Check the list [here](Routing-Middlewares#filters).

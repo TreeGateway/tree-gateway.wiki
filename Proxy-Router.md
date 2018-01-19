@@ -28,3 +28,6 @@ You can configure a proxy router middleware through:
   - Admin Rest API: ```POST /midleware/proxy/router```
   - SDK: ```sdk.middleware.addProxyRouter(name, fileName);```
   - CLI: ```treeGatewayConfig middleware proxyRouter -a <name> ./filename.js```
+
+
+Tree Gateway provide some router middlewares for common tasks already included in its distribution. Check the list [here](Routing-Middlewares#proxy-routers).

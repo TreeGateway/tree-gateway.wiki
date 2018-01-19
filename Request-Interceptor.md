@@ -59,3 +59,5 @@ You can configure a request interceptor middleware through:
   - Admin Rest API: ```POST /midleware/interceptors/request```
   - SDK: ```sdk.middleware.addRequestInterceptor(name, fileName);```
   - CLI: ```treeGatewayConfig middleware requestInterceptor -a <name> ./filename.js```
+
+Tree Gateway provide some interceptor middlewares for common tasks already included in its distribution. Check the list [here](Routing-Middlewares#interceptors).

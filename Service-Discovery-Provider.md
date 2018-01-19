@@ -37,3 +37,5 @@ You can configure a serviceDiscovery Provider middleware through:
   - Admin Rest API: ```POST /midleware/servicediscovery/provider```
   - SDK: ```sdk.middleware.addServiceDiscoveryProvider(name, fileName);```
   - CLI: ```treeGatewayConfig middleware serviceDiscoveryProvider -a <name> ./filename.js```
+
+Tree Gateway provide some service discovery middlewares for common tasks already included in its distribution. Check the list [here](Routing-Middlewares#service-discovery).
