@@ -6,6 +6,7 @@ It support the following properties:
 | -------- | ---- | ----------- | -------- |
 | protocol | [ProtocolConfig](./ProtocolConfig) | The gateway protocol configuration.  | true |
 | underProxy | boolean | If we are behind a reverse proxy (Heroku, Bluemix, AWS if you use an ELB, custom Nginx setup, etc). | false |
+| disableCompression | boolean | By default, all responses are compressed by the gateway. If you want to disable it set this property to true. | false |
 | logger | [LoggerConfig](./LoggerConfig) | Configurations for gateway logger. | false |
 | accessLogger | [AccessLoggerConfig](./AccessLoggerConfig) | Configurations for gateway access logger. | false |
 | statsConfig | [StatsConfig](./StatsConfig) | Configurations for gateway stats. | false |
