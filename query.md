@@ -1,4 +1,6 @@
-This router middleware needs to receive an options object containing the possible targets for the routed API. This object contains the following properties.
+This router middleware can be used to route requests based on a request query parameter provided by the user.
+
+The middleware needs to receive an options object containing the possible targets for the routed API. This object contains the following properties.
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
