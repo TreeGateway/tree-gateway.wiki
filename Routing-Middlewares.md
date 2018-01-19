@@ -26,7 +26,6 @@ Tree Gateway provides some pre defined middlewares to support advanced proxy fea
 |[responseHeaders](./responseHeaders) | Allow to add / update or remove a response header, before send it to client.|
 |[requestXml](./requestXml) | Transform a javascript object (or a json string) in the body of the request to a XML string.|
 |[responseXml](./responseXml) | Transform a XML string in the body of the request into a javascript object.|
-response body.|
 |[requestMustache](./requestMustache) | Use the object in the request body as a parameter to be applied to a mustache template. The result is the new request body.|
 |[responseMustache](./responseMustache) | Use the object in the response body as a parameter to be applied to a mustache template. The result is the new response body.|
 
