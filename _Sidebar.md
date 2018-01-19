@@ -33,6 +33,10 @@
     - [Filter](Filter)
 
 #### [Advanced Routing](Routing-Middlewares)
+  - [Routers](Routing-Middlewares#proxy-routers)
+  - [Filters](Routing-Middlewares#filters)
+  - [Interceptors](Routing-Middlewares#interceptors)
+  - [Service Discovery](Routing-Middlewares#service-discovery)
 
 #### [Middlewares](./Middlewares):
   - [Cors Handler](./Cors-Handler)
