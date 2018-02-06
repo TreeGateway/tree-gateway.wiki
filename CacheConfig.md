@@ -10,7 +10,6 @@ The Cache configuration object must be included in the [API config](./API-Config
 | -------- | ---- | ----------- | -------- |
 | client | [ClientCacheConfig](#clientcacheconfig) | Configuration for a client side cache (in browser). | false |
 | server | [ServerCacheConfig](#servercacheconfig) | Configuration for a server side cache (in a Redis store). | false |
-| group | string[] | A list of [group](./API-Configuration#group) names that should be cached by this configuration. If not provided, everything will be cached. | false |
 
 ## ClientCacheConfig
 
@@ -69,8 +68,7 @@ Example:
                 "cacheTime": "10 minutes",
                 "binary": true,
                 "preserveHeaders" :["access-control-allow-credentials"]
-            },
-            "group": ["Group1"]
+            }
         }
     ]
 }
