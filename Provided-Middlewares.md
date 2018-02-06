@@ -1,4 +1,4 @@
-Tree Gateway provides some pre defined middlewares to handle errors:
+Tree Gateway provides some pre defined middlewares:
 
 ## Error Handlers
 
