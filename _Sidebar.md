@@ -33,6 +33,8 @@
     - [Cors](ApiCorsConfig)
     - [Filter](Filter)
 
+#### [Error Handlers ](Error-Handlers)
+
 #### [Advanced Routing](Routing-Middlewares)
   - [Routers](Routing-Middlewares#proxy-routers)
   - [Filters](Routing-Middlewares#filters)
