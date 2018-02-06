@@ -15,7 +15,7 @@ No matters which method you are using to configure the API, you will need to pro
 | group | [Group](#group)[] | Configure groups of endpoints. | false |
 | proxy | [Proxy](./Proxy) | Configure the proxy engine for this API. | true |
 | authentication | [AuthenticationConfig](./ApiAuthenticationConfig)[] | Configure authentication for this API. | false |
-| throttling | [ThrottlingConfig](./ThrottlingConfig)[] | Configure rate limits for this API. | false |
+| throttling | [ThrottlingConfig](./ApiThrottlingConfig)[] | Configure rate limits for this API. | false |
 | cache | [CacheConfig](./CacheConfig)[] | Configure cache for this API. | false |
 | circuitBreaker | [CircuitBreakerConfig](./CircuitBreakerConfig)[] | Configure a [circuit breaker](http://doc.akka.io/docs/akka/snapshot/common/circuitbreaker.html) for this API. | false |
 | cors | [ApiCorsConfig](./ApiCorsConfig)[] | Configure [cors](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS) support for this API. | false |
