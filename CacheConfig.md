@@ -28,8 +28,7 @@ It support the following properties:
 Example:
 ```json
 {
-    "cache": [
-        {
+    "cache": {
             "client": {
                 "cacheTime": "1 minute",
                 "cacheControl": "public",
@@ -38,7 +37,6 @@ Example:
                 "proxyRevalidate": false
             }
         }
-    ]    
 }
 ```
 
@@ -58,8 +56,7 @@ It support the following properties:
 Example:
 ```json
 {
-    "cache": [
-        {
+    "cache": {
             "client": {
                 "cacheTime": "1 minute",
                 "cacheControl": "public",
@@ -70,6 +67,5 @@ Example:
                 "preserveHeaders" :["access-control-allow-credentials"]
             }
         }
-    ]
 }
 ```

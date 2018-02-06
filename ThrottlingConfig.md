@@ -21,17 +21,14 @@ The Throttling configuration object must be included in the [API config](./API-C
 Example:
 ```json
  {
-    "throttling": [
-        {
+    "throttling": {
             "timeWindow": "one minute",
             "max": 100,
             "delayAfter": 90,
             "delay": "1 second",
-            "group": ["Group1"],
             "keyGenerator": {
                 "name": "myThrollingKeyMiddleware"
             }
         }
-    ]
  }
 ```

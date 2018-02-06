@@ -17,7 +17,7 @@ No matters which method you are using to configure the API, you will need to pro
 | authentication | [AuthenticationConfig](./ApiAuthenticationConfig)[] | Configure authentication for this API. | false |
 | throttling | [ThrottlingConfig](./ApiThrottlingConfig)[] | Configure rate limits for this API. | false |
 | cache | [CacheConfig](./ApiCacheConfig)[] | Configure cache for this API. | false |
-| circuitBreaker | [CircuitBreakerConfig](./CircuitBreakerConfig)[] | Configure a [circuit breaker](http://doc.akka.io/docs/akka/snapshot/common/circuitbreaker.html) for this API. | false |
+| circuitBreaker | [CircuitBreakerConfig](./ApiCircuitBreakerConfig)[] | Configure a [circuit breaker](http://doc.akka.io/docs/akka/snapshot/common/circuitbreaker.html) for this API. | false |
 | cors | [ApiCorsConfig](./ApiCorsConfig)[] | Configure [cors](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS) support for this API. | false |
 | filter | [Filter](./Filter)[] | A List of request filters to be added, in order, to the request pipeline. | false |
 | errorHandler | [MiddlewareConfig](./MiddlewareConfig)[] | An [ErrorHandler](./Error-Handler) middleware to be called to handle any error during request pipeline processing for this API. | false |

@@ -24,14 +24,14 @@ Example (Custom):
 
 ```json
 {
-    "authentication": [{
+    "authentication": {
         "strategy": {
             "name": "myJwtStrategy",
             "options": {
                 "secret": "secret"
             }
         }
-    }]
+    }
 }
 ```
 
@@ -65,7 +65,7 @@ Example:
 
 ```json
 {
-    "authentication": [{
+    "authentication": {
         "strategy": {
             "name": "basic",
             "options": {
@@ -74,7 +74,7 @@ Example:
                 }
             }
         }
-    }]
+    }
 }
 ```
 
@@ -99,7 +99,7 @@ Example:
 
 ```json
 {
-    "authentication": [{
+    "authentication": {
         "strategy": {
             "name": "local", 
             "options": {
@@ -110,7 +110,7 @@ Example:
                 }
             }
         }    
-    }]
+    }
 }
 ```
 
@@ -156,7 +156,7 @@ Example:
 
 ```json
 {
-    "authentication": [{
+    "authentication": {
         "strategy": {
             "name": "jwt",
             "options": {
@@ -172,7 +172,7 @@ Example:
                 }
             }
         } 
-    }]
+    }
 }
 ```
 
