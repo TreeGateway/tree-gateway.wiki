@@ -17,6 +17,7 @@ It support the following properties:
 | filter | [MiddlewareConfig](./MiddlewareConfig)[] | An array of installed [Filter](./Request-Filter) middlewares to be executed, in order, by the request pipeline. | false |
 | serviceDiscovery | [ServiceDiscoveryConfig](./ServiceDiscoveryConfig)[] | Configure Service Discovery Providers. | false |
 | errorHandler | [MiddlewareConfig](./MiddlewareConfig)[] | An [ErrorHandler](./Error-Handler) middleware to be called to handle any error during any request pipeline processing. | false |
+| config | [ApiFeaturesConfig](#apifeaturesconfig) | Declare common configurations to be referenced by differente apis. | false |
 
 
 
@@ -118,4 +119,71 @@ gateway:
         blacklist: 
           - "10.100.*.*"
 
+```
+
+## ApiFeaturesConfig
+
+Declare common configurations that can be used by different APIs.
+
+The ```config``` configuration supports the following properties:
+
+| Property | Type | Description | Required |
+| -------- | ---- | ----------- | -------- |
+| authentication | { [index: string]: [AuthenticationConfig](./AuthenticationConfig) } | Authentication configuration. | true |
+| cache | { [index: string]: [CacheConfig](./CacheConfig) } | Cache configuration. | true |
+| circuitBreaker | { [index: string]: [CircuitBreakerConfig](./CircuitBreakerConfig) } | CircuitBreaker configuration. | true |
+| cors | { [index: string]: [CorsConfig](./CorsConfig) } | Cors configuration. | true |
+| filter | { [index: string]: [MiddlewareConfig](./MiddlewareConfig) } | Filter configuration. | true |
+| throttling | { [index: string]: [ThrottlingConfig](./ThrottlingConfig) } | Throttling configuration. | true |
+
+Example:
+
+```yaml
+gateway:
+    config:
+        authentication:
+            my-basic-validator:
+                strategy:
+                    id: basic
+                    options:
+                        verify:
+                            name: verifyBasicUser
+        cache:
+            my-cache:
+                client:
+                    cacheTime: 1 minute
+                    cacheControl: public
+                    mustRevalidate: false
+                    noTransform: false
+                    proxyRevalidate: false
+                server:
+                    cacheTime: 10 minutes
+                    binary: true
+                    preserveHeaders: access-control-allow-credentials
+        circuitBreaker:
+            my-circuit-breaker:
+                timeout: 1
+                resetTimeout: 3 seconds
+                timeWindow: 2 seconds
+                maxFailures: 1
+                onOpen:
+                    name: myOpenHandler
+        throttling:
+            my-rate-limit:
+                timeWindow: one minute
+                delay: 1 second
+                max: 1
+        cors:
+            my-cors:
+                origin:
+                    enableAll: true
+        filter:
+            my-ip-filter:
+                name: ipFilter
+                options:
+                    blacklist:
+                        - "127.0.0.1"
+                        - "::1"
+                    statusCode: 403
+                    message: IP Filtered
 ```

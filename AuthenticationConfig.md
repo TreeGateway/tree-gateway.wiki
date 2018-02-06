@@ -7,7 +7,6 @@ The Authentication configuration object must be included in the [API config](./A
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
 | strategy | [MiddlewareConfig](./MiddlewareConfig) | The middleware that construct the strategy for authentication. | true |
-| group | string[] | A list of [group](./API-Configuration#group) names that should be authenticated by this authenticator. If not provided, everything will be authenticated. | false |
 | disableStats | boolean | If true, disable the statistical data recording for authentication events. | false |
 | statsConfig | [StatsConfig](./StatsConfig) | Configurations for the authentication stats. | false |
 
@@ -74,8 +73,7 @@ Example:
                     "name": "verifyBasicUser"
                 }
             }
-        },
-        "group": ["Group1"]        
+        }
     }]
 }
 ```
