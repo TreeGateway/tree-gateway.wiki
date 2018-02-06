@@ -20,7 +20,7 @@ No matters which method you are using to configure the API, you will need to pro
 | circuitBreaker | [CircuitBreakerConfig](./CircuitBreakerConfig)[] | Configure a [circuit breaker](http://doc.akka.io/docs/akka/snapshot/common/circuitbreaker.html) for this API. | false |
 | cors | [ApiCorsConfig](./ApiCorsConfig)[] | Configure [cors](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS) support for this API. | false |
 | filter | [Filter](./Filter)[] | A List of request filters to be added, in order, to the request pipeline. | false |
-| errorHandler | [MiddlewareConfig](./MiddlewareConfig)[] | Any installed [ErrorHandler](./Error-Handler) middleware to be called to handle any error during request pipeline processing for this API. | false |
+| errorHandler | [MiddlewareConfig](./MiddlewareConfig)[] | An [ErrorHandler](./Error-Handler) middleware to be called to handle any error during request pipeline processing for this API. | false |
 
 Example:
 ```json
