@@ -6,6 +6,7 @@ It support the following properties:
 | -------- | ---- | ----------- | -------- |
 | granularity | [GranularityConfig](#granularityconfig) | The time serie granularity configuration. | true |
 | prefix | string | A prefix for the timeseries keys on database. | false |
+| requestMapper | [MiddlewareConfig](MiddlewareConfig) | A [request mapper](Request-Mapper) middleware to map request to statistics log entries. | false |
 
 
 ## GranularityConfig

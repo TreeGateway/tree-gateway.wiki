@@ -41,6 +41,7 @@
 
 #### [Other Middlewares](Provided-Middlewares)
   - [Error Handlers](Provided-Middlewares#error-handlers)
+  - [Stats Request Mapper](Provided-Middlewares#stats-request-mappers)
 
 #### [Middlewares](./Middlewares):
   - [Cors Handler](./Cors-Handler)
