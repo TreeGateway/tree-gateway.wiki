@@ -16,6 +16,8 @@ It support the following properties:
 | timeout | string or number | Configure a timeout for the gateway http.Server. You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string. Defaults to 'one minute'.| false |
 | filter | [MiddlewareConfig](./MiddlewareConfig)[] | An array of installed [Filter](./Request-Filter) middlewares to be executed, in order, by the request pipeline. | false |
 | serviceDiscovery | [ServiceDiscoveryConfig](./ServiceDiscoveryConfig)[] | Configure Service Discovery Providers. | false |
+| errorHandler | [MiddlewareConfig](./MiddlewareConfig)[] | Any installed [ErrorHandler](./Error-Handler) middleware to be called to handle any error during any request pipeline processing. | false |
+
 
 
 Example:
