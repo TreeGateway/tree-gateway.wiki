@@ -28,6 +28,7 @@ Tree Gateway provides some pre defined middlewares to support advanced proxy fea
 |[responseXml](./responseXml) | Transform a XML string in the body of the request into a javascript object.|
 |[requestMustache](./requestMustache) | Use the object in the request body as a parameter to be applied to a mustache template. The result is the new request body.|
 |[responseMustache](./responseMustache) | Use the object in the response body as a parameter to be applied to a mustache template. The result is the new response body.|
+|[webSecurity](./webSecurity) | Add some response headers to increase the API security, protecting it from common attacks. |
 
 ## Service Discovery
 

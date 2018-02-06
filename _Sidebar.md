@@ -53,4 +53,5 @@
   - [Proxy Routers](Proxy-Router)
   - [Service Discovery](Service-Discovery)
   - [Service Discovery Provider](Service-Discovery-Provider)
+  - [Error Handler](Error-Handler)
 
