@@ -76,4 +76,4 @@ You can configure an errorHandler middleware through:
   - SDK: ```sdk.middleware.addErrorHandler(name, fileName);```
   - CLI: ```treeGatewayConfig middleware errorHandler -a <name> ./filename.js```
 
-Tree Gateway provide some error handler middlewares for common tasks already included in its distribution. Check the list [here](Routing-Middlewares#service-discovery).
+Tree Gateway provide some error handler middlewares for common tasks already included in its distribution. Check the list [here](Error-Handlers).
