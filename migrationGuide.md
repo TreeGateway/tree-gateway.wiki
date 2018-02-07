@@ -7,7 +7,7 @@ The Tree Gateway 2.0 breaks compatibility with 1.0 version in some few points. B
 
 ### Configuration for API Authentication:
 
-In version 1.0, It was only possible to assign one authentication configuration per API. Version two accepts now an array of configurations
+In version 1.0, It was only possible to assign one authentication configuration per API. Version 2.0 accepts now an array of configurations
 
 ```yaml
 ---
@@ -23,4 +23,4 @@ authentication:
 
 ### Middleware functions:
 
-
+In version 2.0 if a middleware function needs to receive an option parameter to initialize the middleware, it needs to expose a ```factory=true``` property. So, you need to review any custom middleware you have created previously.
