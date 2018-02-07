@@ -12,3 +12,5 @@ If you have any concerns, issues or suggestions, please talk with us using the f
 
   - [Bug report](https://github.com/Leanty/tree-gateway/issues)
   - [Programing Questions/Forum](http://stackoverflow.com/users/8044874)
+
+  If you are using an older tree-gateway version and want to upgrade, check ou [migration guide](migrationGuide):
