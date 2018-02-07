@@ -1,6 +1,6 @@
-Middlewares are functions that allow you to customize the behavior of any API feature, such as Routing, Authentication, Throttling and so on. 
+Middlewares are functions that allow you to customize some step of the request pipeline, such as Routing, Authentication, Throttling and so on. 
 
-Tree Gateway support different kinds of middlewares:
+Tree Gateway support different kinds of middleware:
 
   - **Filter** - run before the request pipeline and decide if the request should or not be processed;
   - **Cors** - you can define white and black lists, specific rules and so on for handle cor requests;
