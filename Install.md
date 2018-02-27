@@ -24,6 +24,6 @@ $ treeGateway
 Or, for docker users:
 
 ```sh
-$ docker run --name tree-gateway -p 8000:8000 --link redis:redis -d tree-gateway
+$ docker run --name tree-gateway -p 8000:8000 --link redis:redis -d treegateway/tree-gateway:latest
 ```
 Now, you can go to [Configuration](./Gateway-Configuration) step.
