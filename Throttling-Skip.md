@@ -1,4 +1,4 @@
-A Throttling Skip middleware is a function used to skip requests. Returning true from the function will skip limiting for that request.
+A Throttling Skip middleware is a function used to skip some requests from the throttling engine verification. Returning true from the function will skip limiting for that request.
 
 It receives the following parameters:
   - request: The request received by the Gateway from the user.
