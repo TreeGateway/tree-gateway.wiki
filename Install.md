@@ -7,7 +7,7 @@ So, if you don't have a [redis](https://redis.io/) database already running, ins
 For [docker](https://www.docker.com/) users, the easiest way to have a simple standalone redis is just running the following command:
 
 ```sh
-$ docker run -p 6379:6379 -d --name redis redis:3.0.7-alpine
+$ docker run -p 6379:6379 -d --name redis redis
 ```
 
 ## Installation

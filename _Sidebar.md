@@ -1,21 +1,23 @@
 #### [Home](https://github.com/Leanty/tree-gateway/wiki)
 #### [Install Gateway](./Install):
-#### [Gateway Configuration](./Gateway-Configuration):
+#### [Configuring the Gateway](./Configuring-Gateway):
   - [tree-gateway Config File](tree-gateway-Config-File)
     - [RedisConfig](RedisConfig)
-    - [GatewayConfig](gatewayconfig)
-      - [ProtocolConfig](ProtocolConfig)
-      - [MonitorConfig](MonitorConfig)
-      - [LoggerConfig](LoggerConfig)
-      - [AccessLoggerConfig](AccessLoggerConfig)
-      - [StatsConfig](StatsConfig)
-      - [AdminConfig](AdminConfig)
-      - [CorsConfig](CorsConfig)
-      - [Filter](gatewayconfig)
-      - [ServiceDiscovery](ServiceDiscoveryConfig)
   - [Admin REST API](Admin-Rest-API)
   - [Node SDK](./Node-SDK)
   - [CLI](./cli)
+
+#### [Gateway Configuration](./Gateway-Configuration)
+  - [GatewayConfig](gatewayconfig)
+    - [ProtocolConfig](ProtocolConfig)
+    - [MonitorConfig](MonitorConfig)
+    - [LoggerConfig](LoggerConfig)
+    - [AccessLoggerConfig](AccessLoggerConfig)
+    - [StatsConfig](StatsConfig)
+    - [AdminConfig](AdminConfig)
+    - [CorsConfig](CorsConfig)
+    - [Filter](gatewayconfig)
+    - [ServiceDiscovery](ServiceDiscoveryConfig)
 
 #### [APIs Management](./APIs-Management):
   - [API Configuration](API-Configuration)
@@ -41,7 +43,7 @@
 
 #### [Other Middlewares](Provided-Middlewares)
   - [Error Handlers](Provided-Middlewares#error-handlers)
-  - [Stats Request Mapper](Provided-Middlewares#stats-request-mappers)
+  - [Request Logger](Provided-Middlewares#request-loggers)
 
 #### [Middlewares](./Middlewares):
   - [Cors Handler](./Cors-Handler)
@@ -58,5 +60,5 @@
   - [Service Discovery](Service-Discovery)
   - [Service Discovery Provider](Service-Discovery-Provider)
   - [Error Handler](Error-Handler)
-  - [Stats Request Mapper](Request-Mapper)
+  - [Request Logger](Request-Logger)
 
