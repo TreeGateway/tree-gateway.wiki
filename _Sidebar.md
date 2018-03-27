@@ -17,7 +17,7 @@
     - [Filter](gatewayconfig)
     - [ServiceDiscovery](ServiceDiscoveryConfig)
 
-#### [APIs Management](./APIs-Management):
+#### [APIs Configuration](./APIs-Configuration):
   - [API Configuration](API-Configuration)
     - [Routing (Proxy Config)](Proxy)
       - [Routers](Proxy#proxyrouter)

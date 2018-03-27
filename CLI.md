@@ -6,6 +6,16 @@ First of all, ensure that you have already installed the gateway and have an ins
 $ npm install -g tree-gateway
 $ treeGateway
 ```
+
+The CLI tool will connect to that instance to execute all configuration commands. To do it, you need to inform tha path to the tree-gateway.yaml configuration file. You can do this by passing the paramenter -c (or --config) to the CLI:
+
+```sh
+$ treeGatewayConfig -c ./tree-gateway.yaml
+```
+
+If you don't provide this parameter, the CLI will try to find the file tree-gateway.yaml under the folder where you are executing the command.
+
+
 Whe can use the CLI to create an user to be used to access the REST API. Here's a sample:
 
 ```sh
