@@ -17,6 +17,10 @@ This is the Api config descriptor. It supports following properties:
 | cors | [ApiCorsConfig](./ApiCorsConfig)[] | Configure [cors](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS) support for this API. | false |
 | filter | [Filter](./Filter)[] | A List of request filters to be added, in order, to the request pipeline. | false |
 | errorHandler | [MiddlewareConfig](./MiddlewareConfig)[] | An [ErrorHandler](./Error-Handler) middleware to be called to handle any error during request pipeline processing for this API. | false |
+| interceptor | [Interceptors](./ApiInterceptors)| Configure request and response interceptors to be added to the request pipeline. | false |
+| disableAnalytics | boolean | Disable all request log recording for this API. | false |
+| parseReqBody | ```string``` or ```Array<string>``` or ```boolean``` | Allows you to control when to parse the request body. Just enable it if you need to access the ```request.body``` inside a proxy middleware, like a ```filter``` or ```interceptor```. If disabled, the request is streamed to the target API, increasing performance. You can inform the expected types of body you are expecting: ```["json", "urlencoded", "raw"]```. Defaults to false. | false |
+| parseCookies | ```boolean``` | Allows you to control when to parse the request cookies. Just enable it if you need to access the ```request.cookies``` inside a proxy middleware, like a ```filter``` or ```interceptor```. Defaults to false. | false |
 
 Example:
 ```json

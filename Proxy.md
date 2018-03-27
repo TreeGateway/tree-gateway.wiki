@@ -8,14 +8,9 @@ The Proxy configuration object must be included in the [API config](./API-Config
 | target | [Target](#target) | The target of the proxied API. | true |
 | httpAgent | [HttpAgent](#httpagent) | Configure the [http.Agent](https://nodejs.org/api/http.html#http_class_http_agent) used by proxy requests. | false |
 | supressViaHeader | boolean | Tree Gateway adds a ```Via``` header on response by default. Yhis option can be used to disable it. | false |
-| interceptor | [Interceptors](#interceptors)| Configure request and response interceptors to be added to the request pipeline. | false |
 | preserveHostHdr | boolean | If true, the gateway will copy the host HTTP header to the proxied express server. | false |
 | timeout | string or number | Configure a specific timeout for requests. Timed-out requests will respond with 504 status code and a X-Timeout-Reason header.  You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string| false |
-| disableStats | boolean | If true, disable the statistical data recording for request accesses. | false |
-| statsConfig | [StatsConfig](./StatsConfig) | Configurations for this API stats. | false |
 | limit | string | This sets the body size limit (default: 1mb). If the body size is larger than the specified (or default) limit, a 413 Request Entity Too Large error will be returned. See [bytes.js](https://www.npmjs.com/package/bytes) for a list of supported formats. This option is ignored if parseReqBody is false. | false |
-| parseReqBody | ```string``` or ```Array<string>``` or ```boolean``` | Allows you to control when to parse the request body. Just enable it if you need to access the ```request.body``` inside a proxy middleware, like a ```filter``` or ```interceptor```. If disabled, the request is streamed to the target API, increasing performance. You can inform the expected types of body you are expecting: ```["json", "urlencoded", "raw"]```. Defaults to false. | false |
-| parseCookies | ```boolean``` | Allows you to control when to parse the request cookies. Just enable it if you need to access the ```request.cookies``` inside a proxy middleware, like a ```filter``` or ```interceptor```. Defaults to false. | false |
 
 
 ## Target
@@ -269,87 +264,3 @@ proxy:
     maxSockets: 200
     timeout: one minute
 ```
-
-## Interceptors
-
-Configure  [request](./Request-Interceptor) and [response](./Response-Interceptor) to the request pipeline. 
-
-It supports the following properties:
-
-| Property | Type | Description | Required |
-| -------- | ---- | ----------- | -------- |
-| request | [Interceptor](#interceptor)[] | A list of request interceptor names | true |
-| response | [Interceptor](#interceptor)[] | A list of response interceptor names | true |
-
-## Interceptor
-
-Configure a request or response interceptor.
-
-It supports the following properties:
-
-| Property | Type | Description | Required |
-| -------- | ---- | ----------- | -------- |
-| middleware | [MiddlewareConfig](./MiddlewareConfig) | The Interceptor configuration. | true |
-| group | string[] | A list of [group](./API-Configuration#group) names that should be intercepted by this interceptor. If not provided, everything will be intercepted. | false |
-
-Example:
-```json
-{
-    "proxy": {
-        "target": {
-            "host": "http://httpbin.org"
-        },
-        "interceptor": {
-            "request": [
-                {
-                    "middleware": {
-                        "name":"myRequestInterceptor"
-                    }, 
-                    "group": ["Group1"]
-                },
-                {
-                    "middleware": {
-                        "name":"mySecondRequestInterceptor"
-                    }
-                }
-            ], 
-            "response": [
-                {
-                    "middleware": {
-                        "name":"myResponseInterceptor"}
-                    }, 
-                {
-                    "middleware": {
-                        "name":"SecondInterceptor"
-                    }, "group": ["Group1"]
-                }
-            ] 
-        },
-        "timeout": 5000
-    }
-}
-```
-
-or
-
-```yml
-proxy:
-  target:
-    host: http://httpbin.org
-  interceptor:
-    request:
-    - middleware:
-        name: myRequestInterceptor
-      group:
-      - Group1
-    - middleware:
-        name: mySecondRequestInterceptor
-    response:
-    - middleware:
-        name: myResponseInterceptor
-    - middleware:
-        name: SecondInterceptor
-      group:
-      - Group1
-  timeout: 5000
-  ```

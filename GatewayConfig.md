@@ -130,14 +130,14 @@ The ```config``` configuration supports the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
-| authentication | { [index: string]: [AuthenticationConfig](./AuthenticationConfig) } | Authentication configuration. | true |
-| cache | { [index: string]: [CacheConfig](./CacheConfig) } | Cache configuration. | true |
-| circuitBreaker | { [index: string]: [CircuitBreakerConfig](./CircuitBreakerConfig) } | CircuitBreaker configuration. | true |
-| cors | { [index: string]: [CorsConfig](./CorsConfig) } | Cors configuration. | true |
-| filter | { [index: string]: [MiddlewareConfig](./MiddlewareConfig) } | Filter configuration. | true |
-| throttling | { [index: string]: [ThrottlingConfig](./ThrottlingConfig) } | Throttling configuration. | true |
-| interceptor | { [index: string]: [ThrottlingConfig](./Proxy#interceptors) } | Interceptors configuration. | true |
-| errorHandler | { [index: string]: [MiddlewareConfig](./MiddlewareConfig) } | ErrorHandler configuration. | true |
+| authentication | { [index: string]: [AuthenticationConfig](./AuthenticationConfig) } | Authentication configuration. | false |
+| cache | { [index: string]: [CacheConfig](./CacheConfig) } | Cache configuration. | false |
+| circuitBreaker | { [index: string]: [CircuitBreakerConfig](./CircuitBreakerConfig) } | CircuitBreaker configuration. | false |
+| cors | { [index: string]: [CorsConfig](./CorsConfig) } | Cors configuration. | false |
+| filter | { [index: string]: [MiddlewareConfig](./MiddlewareConfig) } | Filter configuration. | false |
+| throttling | { [index: string]: [ThrottlingConfig](./ThrottlingConfig) } | Throttling configuration. | false |
+| interceptor | [Interceptors](./Interceptors) | Interceptors configuration. | false |
+| errorHandler | { [index: string]: [MiddlewareConfig](./MiddlewareConfig) } | ErrorHandler configuration. | false |
 
 Example:
 
@@ -189,6 +189,16 @@ gateway:
                         - "::1"
                     statusCode: 403
                     message: IP Filtered
+        interceptor:
+            request:
+                my-interceptor:
+                    name: myRequestInterceptor
+                    options:
+                        parameter1: value1
+            response:
+                my-other- interceptor:
+                    name: myResponseInterceptor
+                    
 ```
 
 ## RequestAnalyticsConfig
