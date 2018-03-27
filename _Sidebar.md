@@ -8,7 +8,7 @@
   - [Node SDK](./Node-SDK)
 
 #### [APIs Configuration](./APIs-Configuration):
-  - [API Configuration](API-Configuration)
+  - [ApiConfig](ApiConfig)
     - [Routing (Proxy Config)](Proxy)
       - [Routers](Proxy#proxyrouter)
         - [Service Discovery](Proxy#service-discovery)
