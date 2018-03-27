@@ -4,8 +4,8 @@
   - [tree-gateway Config File](tree-gateway-Config-File)
     - [RedisConfig](RedisConfig)
   - [Admin REST API](Admin-Rest-API)
-  - [Node SDK](./Node-SDK)
   - [CLI](./cli)
+  - [Node SDK](./Node-SDK)
 
 #### [Gateway Configuration](./Gateway-Configuration)
   - [GatewayConfig](gatewayconfig)

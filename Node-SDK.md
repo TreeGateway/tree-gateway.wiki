@@ -4,9 +4,14 @@ Example:
 ```typescript
 const fs = require('fs-extra')
 const SDK = require('tree-gateway/admin/config/sdk')
-const config = require("./tree-gateway.json");
+const utils = require('tree-gateway/utils/config');
+const config = require("./gateway.json");
  
-SDK.initialize(config.gateway)
+SDK.initialize({
+    defaultHost: utils.getSwaggerHost(config),
+    swaggerUrl: utils.getSwaggerUrl(config),
+    token: utils.generateSecurityToken(config)
+  })
   .then(sdk => {
         const pathApi = './test/data/apis/';
         
@@ -30,7 +35,6 @@ SDK.initialize(config.gateway)
   });
 ```
 
-This SDK is initialized receiving the tree-gateway config object.
-The SDK, internaly, will call the gateway [Admin Rest API](./Admin-Rest-API) in the host configured by the ```admin.apiDocs.host``` configuration property, or ```localhost``` by default.
+The SDK, internaly, will call the gateway [Admin Rest API](./Admin-Rest-API).
 
 The Node SDK also include typescript definitions (*.d.ts files) for Typescript users.

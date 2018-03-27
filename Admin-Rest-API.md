@@ -1,4 +1,4 @@
-In order to interact with the Gateway REST Api you must create a first user/password.
+In order to interact with the Gateway REST Api you must create first one user/password.
 
 To create this fisrt user, you must use the [CLI](./cli) tool (treeGatewayConfig). 
 
