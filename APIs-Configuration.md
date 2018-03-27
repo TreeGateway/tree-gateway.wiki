@@ -1,3 +1,5 @@
+The gateway configurations are persisted inside the redis database and can be altered through the Admin REST API, Node SDK or CLI tool.
+
 Lets show here how to manage APIs into the gateway using the CLI tool.
 
 ## Creating an API configuration

@@ -7,16 +7,6 @@
   - [CLI](./cli)
   - [Node SDK](./Node-SDK)
 
-#### [Gateway Configuration](./Gateway-Configuration)
-  - [GatewayConfig](gatewayconfig)
-    - [ProtocolConfig](ProtocolConfig)
-    - [LoggerConfig](LoggerConfig)
-    - [AccessLoggerConfig](AccessLoggerConfig)
-    - [AdminConfig](AdminConfig)
-    - [CorsConfig](CorsConfig)
-    - [Filter](gatewayconfig)
-    - [ServiceDiscovery](ServiceDiscoveryConfig)
-
 #### [APIs Configuration](./APIs-Configuration):
   - [API Configuration](API-Configuration)
     - [Routing (Proxy Config)](Proxy)
@@ -32,6 +22,16 @@
     - [Circuit Breaker](ApiCircuitBreakerConfig)
     - [Cors](ApiCorsConfig)
     - [Filter](Filter)
+
+#### [Gateway Configuration](./Gateway-Configuration)
+  - [GatewayConfig](gatewayconfig)
+    - [ProtocolConfig](ProtocolConfig)
+    - [LoggerConfig](LoggerConfig)
+    - [AccessLoggerConfig](AccessLoggerConfig)
+    - [AdminConfig](AdminConfig)
+    - [CorsConfig](CorsConfig)
+    - [Filter](gatewayconfig)
+    - [ServiceDiscovery](ServiceDiscoveryConfig)
 
 #### [Advanced Routing](Routing-Middlewares)
   - [Routers](Routing-Middlewares#proxy-routers)

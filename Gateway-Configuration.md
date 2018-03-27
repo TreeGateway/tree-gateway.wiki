@@ -1,5 +1,3 @@
-The gateway configurations are persisted inside the redis database and can be altered through the Admin REST API, Node SDK or CLI tool.
-
 Lets show here how to read or change the gateway config using the CLI tool.
 
 ## Reading Gateway configuration
