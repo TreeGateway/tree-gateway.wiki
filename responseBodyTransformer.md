@@ -19,19 +19,19 @@ proxy:
   target:
     host: http://httpbin.org
   timeout: five seconds
-  interceptor:
-    response:
-      - middleware:
-          name: responseBodyTransformer
-          options:
-            expression: >
-              {
-                'argumentNames': $sort($keys(args), function($l, $r) {
-                    $l < $r
-                  })
-              }
-        group:
-          - Group1
+interceptor:
+  response:
+    - middleware:
+        name: responseBodyTransformer
+        options:
+          expression: >
+            {
+              'argumentNames': $sort($keys(args), function($l, $r) {
+                  $l < $r
+                })
+            }
+      group:
+        - Group1
 
 ```        
 It will transform the original response returned by the API. For the given URL:

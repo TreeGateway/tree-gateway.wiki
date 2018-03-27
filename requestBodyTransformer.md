@@ -20,20 +20,20 @@ group:
 proxy:
   target:
     host: http://httpbin.org
-  parseReqBody: true
   timeout: five seconds
-  interceptor:
-    request:
-      - middleware:
-          name: requestBodyTransformer
-          options:
-            expression: >
-              {
-                'name': Account.'Account Name',
-                'myPurpleProducts':Account.Order[*].Product[Description.Colour='Purple']
-              }
-        group:
-          - Group1
+parseReqBody: true
+interceptor:
+  request:
+    - middleware:
+        name: requestBodyTransformer
+        options:
+          expression: >
+            {
+              'name': Account.'Account Name',
+              'myPurpleProducts':Account.Order[*].Product[Description.Colour='Purple']
+            }
+      group:
+        - Group1
 
 ```        
 It will transform the original request received by the Gateway. For Example:

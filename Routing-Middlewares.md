@@ -32,6 +32,6 @@ Tree Gateway provides some pre defined middlewares to support advanced proxy fea
 
 ## Service Discovery
 
-| Interceptor | Description |
+| Middleware | Description |
 |------------ | ------------|
 |[consul](./consul) | Consult [consul](https://www.consul.io/) registry to find out the target destination for the request.|
