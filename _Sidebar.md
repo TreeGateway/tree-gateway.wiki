@@ -12,7 +12,6 @@
     - [Routing (Proxy Config)](Proxy)
       - [Routers](Proxy#proxyrouter)
         - [Service Discovery](Proxy#service-discovery)
-      - [Interceptors](Proxy#interceptors)
       - [Advanced Routing](Routing-Middlewares)
     - [Authentication](ApiAuthenticationConfig)
     - [Throttling (Rate Limits)](ApiThrottlingConfig)
@@ -22,6 +21,7 @@
     - [Circuit Breaker](ApiCircuitBreakerConfig)
     - [Cors](ApiCorsConfig)
     - [Filter](Filter)
+    - [Interceptors](ApiInterceptors)
 
 #### [Gateway Configuration](./Gateway-Configuration)
   - [GatewayConfig](gatewayconfig)
