@@ -1,6 +1,4 @@
-This is the Gateway config descriptor. It can be configured inside [tree-gateway Config File](./tree-gateway-Config-File) or passed directly to the ```SDK.gateway.updateConfig()``` method.
-
-It support the following properties:
+This is the Gateway config descriptor. It support the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
