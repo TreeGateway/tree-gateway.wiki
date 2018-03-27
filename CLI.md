@@ -6,7 +6,7 @@ First of all, ensure that you have already installed the gateway and have an ins
 $ npm install -g tree-gateway
 $ treeGateway
 ```
-In order to start using TreeGateway, you must create the first user. Whe can do this by using the CLI tool. Here's a sample:
+Whe can use the CLI to create an user to be used to access the REST API. Here's a sample:
 
 ```sh
 $ treeGatewayConfig users add -l sampleuserlogin -p sampleuserpassword -n sampleusername -r admin config
@@ -27,6 +27,8 @@ The program allow you to configure:
   - middlewares;
   - apis;
   - users for the REST Apis
+  - import / export gateway configurations
+  
 If you need help for a specific command, just type:
 
 ```sh
