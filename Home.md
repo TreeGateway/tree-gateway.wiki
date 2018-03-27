@@ -1,4 +1,4 @@
-#### **Welcome to the Tree Gateway Wiki!**
+#### **Welcome to the Tree Gateway 3.0 Wiki!**
 
 _Here, you will be guided through each functionality of our project._
 
