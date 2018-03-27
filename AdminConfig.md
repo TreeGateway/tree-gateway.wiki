@@ -7,8 +7,6 @@ It support the following properties:
 | protocol | [ProtocolConfig](./ProtocolConfig) | The protocol configuration for the admin module.  | true |
 | userService | [UsersConfig](#usersconfig) | Configurations for admin users service.  | true |
 | accessLogger | [AccessLoggerConfig](./AccessLoggerConfig) | Configurations for admin access log.  | false |
-| disableStats | boolean | If true, disabled the statistical data recording for admin tasks. | false |
-| statsConfig | [StatsConfig](./StatsConfig) | Configurations for admin stats. | false |
 | apiDocs | [ApiDocs](#apidocs) | If provided, the service will publish all api documentation under the informed path. | false |
 | cors | [CorsConfig](./CorsConfig) | Configure cors support for Admin API requests. | false |
 | filter | [MiddlewareConfig](./MiddlewareConfig)[] | An array of installed [Filter](./Request-Filter) middlewares to be executed, in order, by the request pipeline. | false |

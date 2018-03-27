@@ -4,7 +4,7 @@ It support the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
-| level | ```'error'```, ```'info'``` or ```'debug'``` | Configure the minimum log level. | false |
+| level | ```'error'```, ```'warn'```, ```'info'``` or ```'debug'``` | Configure the minimum log level. | false |
 | console | [LogConsoleConfig](#logconsoleconfig) | Configure a Console reporter for the log system. | false |
 | file | [LogFileConfig](#logfileconfig) | Configure a File reporter for the log system. | false |
 
@@ -15,7 +15,7 @@ It support the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
-| level | ```'error'```, ```'info'``` or ```'debug'``` | Configure the minimum log level for this reporter. | false |
+| level | ```'error'```, ```'warn'```, ```'info'``` or ```'debug'``` | Configure the minimum log level for this reporter. | false |
 | timestamp | boolean | Flag indicating if we should prepend output with timestamps (default true). | false |
 | silent | boolean | Flag indicating whether to suppress output. | false |
 | colorize | boolean |  Flag indicating if we should colorize output. | false |
@@ -34,7 +34,7 @@ It support the following properties:
 
 | Property | Type | Description | Required |
 | -------- | ---- | ----------- | -------- |
-| level | ```'error'```, ```'info'``` or ```'debug'``` | Configure the minimum log level for this reporter. | false |
+| level | ```'error'```, ```'warn'```, ```'info'``` or ```'debug'``` | Configure the minimum log level for this reporter. | false |
 | outputDir | string | The directory name where the log files will be saved. | false |
 | timestamp | boolean | Flag indicating if we should prepend output with timestamps (default true). | false |
 | silent | boolean | Flag indicating whether to suppress output. | false |
