@@ -2,7 +2,7 @@ The gateway configurations are persisted inside the redis database and can be al
 
 Lets show here how to read or change the gateway config using the CLI tool.
 
-## Reading Gatway configuration
+## Reading Gateway configuration
 
 You can run the following command to retrieve the gateway config and save it in a file called `gateway.yaml`:
 
@@ -63,7 +63,7 @@ accessLogger:
 healthcheck: /healthcheck
 ```
 
-## Writing Gatway configuration
+## Writing Gateway configuration
 
 You can then change anything in the `gateway.yaml` file and then update the gateway with that configuration, running:
 
