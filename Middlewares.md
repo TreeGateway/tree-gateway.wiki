@@ -10,6 +10,7 @@ Tree Gateway support different kinds of middleware:
   - **Service Discovery** - Integrate a service discovery provider, like consul, to your request pipeline to define the target of your service requests;
   - **Circuit Breaker** - allows you to customize actions whenever some circuit breaker event occurs, such as 'open', 'close' or 'rejected'.
   - **Error Handler** - allow you to customize all error messages.
+  - **Request Logger** - allow you to customize waht to do with your logs collected during requests processing.
 
 When defining a middleware, you must create a ```.js``` file that exports the middleware function, like:
 

@@ -5,7 +5,7 @@ _Here, you will be guided through each functionality of our project._
   - A brief introduction can be found on our [README](https://github.com/Leanty/tree-gateway)
   - To begin, first let's [Install Tree-Gateway](./Install)
   - After this, we can [configure it](./Configuring-Gateway) in order to ...
-  - [Start using your APIs](./API-Configuration)
+  - [Start using your APIs](./APIs-Configuration)
 
 If you have any concerns, issues or suggestions, please talk with us using the following channels: 
 

@@ -39,6 +39,8 @@ proxy:
 id: 5a69e1f8cbeed907f6acb328
 ```
 
+**Take a look at [ApiConfig](./ApiConfig) to learn more about the api configuration file.**
+
 ## List APIs configurations
 
 To see the APIs configured, use the CLI as:
