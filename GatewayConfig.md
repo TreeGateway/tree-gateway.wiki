@@ -6,19 +6,17 @@ This is the Gateway config descriptor. It support the following properties:
 | underProxy | boolean | If we are behind a reverse proxy (Heroku, Bluemix, AWS if you use an ELB, custom Nginx setup, etc). | false |
 | disableCompression | boolean | By default, all responses are compressed by the gateway. If you want to disable it set this property to true. | false |
 | disableApiIdValidation | boolean | Disable the validation of API Ids. If the id is not validated, the data could not be synchronizable to Leanty dashboard. | false |
-| disableStats | boolean | Disable all stats recording for the gateway. | false |
 | logger | [LoggerConfig](./LoggerConfig) | Configurations for gateway logger. | false |
 | accessLogger | [AccessLoggerConfig](./AccessLoggerConfig) | Configurations for gateway access logger. | false |
-| statsConfig | [StatsConfig](./StatsConfig) | Configurations for gateway stats. | false |
-| monitor | [MonitorConfig](./MonitorConfig)[] | Create monitors to actively collect some stats. | false |
 | admin | [AdminConfig](./AdminConfig) | If provided, Configure the admin service for the gateway. | false |
 | cors | [CorsConfig](./CorsConfig) | Configure default [cors](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS) support for API requests.  It can be configured also in the API configuration. | false |
 | timeout | string or number | Configure a timeout for the gateway http.Server. You can inform the amount of milisencods, or use a [human-interval](https://www.npmjs.com/package/human-interval) string. Defaults to 'one minute'.| false |
 | filter | [MiddlewareConfig](./MiddlewareConfig)[] | An array of installed [Filter](./Request-Filter) middlewares to be executed, in order, by the request pipeline. | false |
 | serviceDiscovery | [ServiceDiscoveryConfig](./ServiceDiscoveryConfig)[] | Configure Service Discovery Providers. | false |
+| healthcheck | string | Configure an healthcheck endpoint for the gateway. Provide here the path where the healthcheck service will respond. | false |
 | errorHandler | [MiddlewareConfig](./MiddlewareConfig)[] | An [ErrorHandler](./Error-Handler) middleware to be called to handle any error during any request pipeline processing. | false |
-| config | [ApiFeaturesConfig](#apifeaturesconfig) | Declare common configurations to be referenced by differente apis. | false |
-
+| config | [ApiPipelineConfig](#apipipelineconfig) | Declare common configurations to be referenced by differente apis. | false |
+| analytics | [RequestAnalyticsConfig](#requestanalyticsconfig) | Inform how request analytics should be stored by the gateway. | false |
 
 
 Example:
@@ -118,10 +116,13 @@ gateway:
       options: 
         blacklist: 
           - "10.100.*.*"
+  analytics:
+    enabled: true
+    logger: redis
 
 ```
 
-## ApiFeaturesConfig
+## ApiPipelineConfig
 
 Declare common configurations that can be used by different APIs.
 
@@ -135,6 +136,8 @@ The ```config``` configuration supports the following properties:
 | cors | { [index: string]: [CorsConfig](./CorsConfig) } | Cors configuration. | true |
 | filter | { [index: string]: [MiddlewareConfig](./MiddlewareConfig) } | Filter configuration. | true |
 | throttling | { [index: string]: [ThrottlingConfig](./ThrottlingConfig) } | Throttling configuration. | true |
+| interceptor | { [index: string]: [ThrottlingConfig](./Proxy#interceptors) } | Interceptors configuration. | true |
+| errorHandler | { [index: string]: [MiddlewareConfig](./MiddlewareConfig) } | ErrorHandler configuration. | true |
 
 Example:
 
@@ -187,3 +190,12 @@ gateway:
                     statusCode: 403
                     message: IP Filtered
 ```
+
+## RequestAnalyticsConfig
+
+Inform how request analytics should be stored by the gateway. Supports the following properties:
+
+| Property | Type | Description | Required |
+| -------- | ---- | ----------- | -------- |
+| enabled | boolean | Enable log recording for the gateway requests. | false |
+| logger | [MiddlewareConfig](./MiddlewareConfig)| The [logger middleware](./Request-Logger). | false |
