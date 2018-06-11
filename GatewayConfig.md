@@ -209,3 +209,18 @@ Inform how request analytics should be stored by the gateway. Supports the follo
 | -------- | ---- | ----------- | -------- |
 | enabled | boolean | Enable log recording for the gateway requests. | false |
 | logger | [MiddlewareConfig](./MiddlewareConfig)| The [logger middleware](./Request-Logger). | false |
+
+Example:
+
+```yaml
+gateway:
+    analytics:
+        enabled: true
+        logger:
+            name: redis
+            options:
+                maxEntries: 2000
+
+```
+
+This example configure the gateway to store all request logs into the redis instance. It will keep the last 2000 entries under a list called ```{REQUEST_LOG}```
