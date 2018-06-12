@@ -32,6 +32,7 @@
     - [CorsConfig](CorsConfig)
     - [Filter](gatewayconfig)
     - [ServiceDiscovery](ServiceDiscoveryConfig)
+    - [Monitoring](GatewayConfig#RequestAnalyticsConfig)
 
 #### [Advanced Routing](Routing-Middlewares)
   - [Routers](Routing-Middlewares#proxy-routers)

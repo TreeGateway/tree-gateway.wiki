@@ -223,4 +223,6 @@ gateway:
 
 ```
 
-This example configure the gateway to store all request logs into the redis instance. It will keep the last 2000 entries under a list called ```{REQUEST_LOG}```
+You can use any custom middleware to handle the gateway log requests. Tree Gateway already includes a middleware to store the logs into the redis.
+
+This example configure the gateway to use the redis middleware. It will keep the last 2000 entries under a list called ```{REQUEST_LOG}```
